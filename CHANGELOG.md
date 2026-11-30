@@ -2,6 +2,15 @@
 
 All notable releases of **Lekt** (`com.jianlanzhiwei.lekt`) are documented here.
 
+## [1.8.1] — 2026-12-01
+### Added & Fixed (Real-World `.edu` / `.gov` Corpus Hardening)
+- **ISO `7.21.4.2-1/2` Incomplete `/CharSet` & `/CIDSet` Auto-Fix (PDF/A-1 Safe):** Deterministically strips stale/incomplete optional `/CIDSet` and `/CharSet` streams from embedded font descriptors emitted by Microsoft Word, Acrobat PDFMaker, and Adobe InDesign (which affected **47.4%** of audited U.S. `.edu`/`.gov` PDFs in our [2026 benchmark](https://lektpdf.com/us-public-pdf-accessibility-benchmark-2026)), while automatically detecting and preserving `/CharSet`/`/CIDSet` on PDF/A-1 documents (`pdfaid:part=1`).
+- **ISO `7.9-1` `<Note>` Missing `/ID` & `/IDTree` Sync:** Assigns collision-free unique `/ID` entries to `<Note>` (and RoleMapped `Note`) structure elements and synchronizes `/StructTreeRoot /IDTree`.
+- **ISO `7.10-1/2` Optional Content (`OCProperties`) Repair:** Populates missing layer configuration `/Name` entries and strips forbidden `/AS` usage-application dictionaries from `/OCProperties /D` and `/Configs`.
+- **ISO `7.18.5-2` `<Link>` `/Alt` → Annotation `/Contents` Sync:** Ensures every `PDAnnotationLink` carries non-blank `/Contents` text by syncing enclosing `<Link>` `/Alt` text (instead of skipping annotations when `<Link>` already has `/Alt`).
+- **Accurate Matterhorn Explainer Mapping:** Corrected `6.2:1` → `01-001` (`MarkInfo`, auto-fixable) and `7.1:1`/`7.1:2` → `01-002` (Artifact/Tag nesting), and registered explicit Tier-1 auto-fix entries for `7.21.4.2:1/2`, `7.9:1`, and `7.10:1/2`.
+- **Verified Zero-Pixel Regression:** Passed `297/297` official veraPDF `PDF_UA-1` corpus (`0px` diff, `0` crashes, `75/156` improved), `138/138` official `PDF_UA-2` corpus (`0px` diff), and `63/63` checked pages across real `.edu`/`.gov` wild PDFs with `0` changed pixels.
+
 ## [1.8.0] — 2026-11-28
 ### Added & Improved
 - **Batch Auditor Row Selection, Search & By-Clause Filter Bar:** Select individual files via row checkboxes for targeted **Batch Auto-Fix** or **Batch Vector Auto-Tag / Offline OCR**, filter instant matches by filename, title, or clause, and click aggregated **By Clause** chips (`[06-002]`, `[15-003]`, `[13-004]`, etc.) to isolate affected documents across large department folders.

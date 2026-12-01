@@ -1,0 +1,2872 @@
+[
+  {
+    "institution": "Arkansas State University",
+    "domain": "astate.edu",
+    "state": "AR",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 12,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-10"
+    ]
+  },
+  {
+    "institution": "Bismarck State College",
+    "domain": "bismarckstate.edu",
+    "state": "ND",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 11,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Black Hills State University",
+    "domain": "bhsu.edu",
+    "state": "SD",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 4,
+    "total_pages": 60,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 48.6,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.3-1"
+    ]
+  },
+  {
+    "institution": "Bridgewater State University",
+    "domain": "bridgew.edu",
+    "state": "MA",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 3,
+    "total_pages": 106,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 67.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-1"
+    ]
+  },
+  {
+    "institution": "Cal Poly San Luis Obispo",
+    "domain": "calpoly.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 1,
+    "total_pages": 4,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 80.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.1-10",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "California State University Fullerton",
+    "domain": "fullerton.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 1,
+    "total_pages": 4,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 25.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-10",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "California State University Long Beach",
+    "domain": "csulb.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 4,
+    "total_pages": 18,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 89.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:5-1",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Central Connecticut State University",
+    "domain": "ccsu.edu",
+    "state": "CT",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 4,
+    "total_pages": 42,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-8"
+    ]
+  },
+  {
+    "institution": "Central Michigan University",
+    "domain": "cmich.edu",
+    "state": "MI",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 2,
+    "total_pages": 3,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "City of Boston",
+    "domain": "boston.gov",
+    "state": "MA",
+    "sector": "gov",
+    "carnegie_or_type": "Municipal Government",
+    "sample_pdfs": 4,
+    "total_pages": 76,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 66.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "City of Denver",
+    "domain": "denvergov.org",
+    "state": "CO",
+    "sector": "gov",
+    "carnegie_or_type": "Municipal Government",
+    "sample_pdfs": 4,
+    "total_pages": 32,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 45.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.1-2",
+      "ISO_14289_1:7.1-1"
+    ]
+  },
+  {
+    "institution": "City of New York",
+    "domain": "nyc.gov",
+    "state": "NY",
+    "sector": "gov",
+    "carnegie_or_type": "Municipal Government",
+    "sample_pdfs": 4,
+    "total_pages": 75,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 3,
+    "tier1_autofix_pct": 70.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "City of Orlando",
+    "domain": "orlando.gov",
+    "state": "FL",
+    "sector": "gov",
+    "carnegie_or_type": "Municipal Government",
+    "sample_pdfs": 3,
+    "total_pages": 119,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.5-1"
+    ]
+  },
+  {
+    "institution": "City of Philadelphia",
+    "domain": "phila.gov",
+    "state": "PA",
+    "sector": "gov",
+    "carnegie_or_type": "Municipal Government",
+    "sample_pdfs": 1,
+    "total_pages": 8,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 27.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.1-1",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "City of San Diego",
+    "domain": "sandiego.gov",
+    "state": "CA",
+    "sector": "gov",
+    "carnegie_or_type": "Municipal Government",
+    "sample_pdfs": 4,
+    "total_pages": 14,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 99.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "Clemson University",
+    "domain": "clemson.edu",
+    "state": "SC",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 33,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 95.6,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Cleveland State University",
+    "domain": "csuohio.edu",
+    "state": "OH",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 13,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 88.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "College of DuPage",
+    "domain": "cod.edu",
+    "state": "IL",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 3,
+    "total_pages": 51,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 3,
+    "tier1_autofix_pct": 85.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.1-7"
+    ]
+  },
+  {
+    "institution": "College of Southern Nevada",
+    "domain": "csn.edu",
+    "state": "NV",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 23,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 48.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.21.4.1-1"
+    ]
+  },
+  {
+    "institution": "College of Western Idaho",
+    "domain": "cwi.edu",
+    "state": "ID",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 2,
+    "total_pages": 2,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 87.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Colorado School of Mines",
+    "domain": "mines.edu",
+    "state": "CO",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 2,
+    "total_pages": 21,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 54.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.1-3"
+    ]
+  },
+  {
+    "institution": "Colorado State University",
+    "domain": "colostate.edu",
+    "state": "CO",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 2,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "Columbus State Community College",
+    "domain": "cscc.edu",
+    "state": "OH",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 1,
+    "total_pages": 2,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 80.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:5-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Commonwealth of Pennsylvania",
+    "domain": "pa.gov",
+    "state": "PA",
+    "sector": "gov",
+    "carnegie_or_type": "State Government",
+    "sample_pdfs": 1,
+    "total_pages": 5,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 76.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Community College of Rhode Island",
+    "domain": "ccri.edu",
+    "state": "RI",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 64.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.1-3"
+    ]
+  },
+  {
+    "institution": "Community College System of NH",
+    "domain": "ccsnh.edu",
+    "state": "NH",
+    "sector": "edu",
+    "carnegie_or_type": "Community College System",
+    "sample_pdfs": 4,
+    "total_pages": 56,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 97.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "CT State Community College",
+    "domain": "ctstate.edu",
+    "state": "CT",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 8,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 28.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.18.4-2",
+      "ISO_14289_1:7.2-20"
+    ]
+  },
+  {
+    "institution": "Des Moines Area Community College",
+    "domain": "dmacc.edu",
+    "state": "IA",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 19,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 66.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "District of Columbia Government",
+    "domain": "dc.gov",
+    "state": "DC",
+    "sector": "gov",
+    "carnegie_or_type": "Municipal Government",
+    "sample_pdfs": 2,
+    "total_pages": 4,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "East Tennessee State University",
+    "domain": "etsu.edu",
+    "state": "TN",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 20,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 92.6,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.21.4.1-1"
+    ]
+  },
+  {
+    "institution": "Eastern Connecticut State University",
+    "domain": "easternct.edu",
+    "state": "CT",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.1-9"
+    ]
+  },
+  {
+    "institution": "Fairmont State University",
+    "domain": "fairmontstate.edu",
+    "state": "WV",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 4,
+    "total_pages": 7,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 97.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.4-1"
+    ]
+  },
+  {
+    "institution": "Florida Atlantic University",
+    "domain": "fau.edu",
+    "state": "FL",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 96,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 44.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.21.5-1"
+    ]
+  },
+  {
+    "institution": "George Mason University",
+    "domain": "gmu.edu",
+    "state": "VA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 40,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 59.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.5-1"
+    ]
+  },
+  {
+    "institution": "Grand Valley State University",
+    "domain": "gvsu.edu",
+    "state": "MI",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 4,
+    "total_pages": 128,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 66.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Idaho State University",
+    "domain": "isu.edu",
+    "state": "ID",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 8,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 99.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Illinois State University",
+    "domain": "illinoisstate.edu",
+    "state": "IL",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 29,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 84.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Iowa State University",
+    "domain": "iastate.edu",
+    "state": "IA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 2,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 98.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.21.4.1-1",
+      "ISO_14289_1:7.1-10"
+    ]
+  },
+  {
+    "institution": "Irvine Valley College",
+    "domain": "ivc.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 1,
+    "total_pages": 2,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 20.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.1-10",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "Ivy Tech Community College",
+    "domain": "ivytech.edu",
+    "state": "IN",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 3,
+    "total_pages": 6,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.2-3"
+    ]
+  },
+  {
+    "institution": "Jackson State University",
+    "domain": "jsums.edu",
+    "state": "MS",
+    "sector": "edu",
+    "carnegie_or_type": "HBCU R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 11,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 2.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-2",
+      "ISO_14289_1:7.1-1",
+      "ISO_14289_1:7.2-10"
+    ]
+  },
+  {
+    "institution": "James Madison University",
+    "domain": "jmu.edu",
+    "state": "VA",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 11,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 93.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Kansas State University",
+    "domain": "k-state.edu",
+    "state": "KS",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 4,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 92.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.3-1"
+    ]
+  },
+  {
+    "institution": "Kapiolani Community College",
+    "domain": "kapiolani.hawaii.edu",
+    "state": "HI",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 18,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 2,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "Kennesaw State University",
+    "domain": "kennesaw.edu",
+    "state": "GA",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 6,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 79.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Kent State University",
+    "domain": "kent.edu",
+    "state": "OH",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 6,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 57.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.5-1"
+    ]
+  },
+  {
+    "institution": "Laramie County Community College",
+    "domain": "lccc.wy.edu",
+    "state": "WY",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 184,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 93.6,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-42",
+      "ISO_14289_1:7.3-1"
+    ]
+  },
+  {
+    "institution": "Louisiana State University",
+    "domain": "lsu.edu",
+    "state": "LA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 20,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 55.6,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.1-3"
+    ]
+  },
+  {
+    "institution": "Louisiana Tech University",
+    "domain": "latech.edu",
+    "state": "LA",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 9,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 70.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.5-1",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "Madison Area Technical College",
+    "domain": "madisoncollege.edu",
+    "state": "WI",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 144,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 87.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.5-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Marshall University",
+    "domain": "marshall.edu",
+    "state": "WV",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 25,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "Miami Dade College",
+    "domain": "mdc.edu",
+    "state": "FL",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 2,
+    "total_pages": 31,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 40.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.5-1",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Miami University",
+    "domain": "miamioh.edu",
+    "state": "OH",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 16,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 99.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.21.4.1-1"
+    ]
+  },
+  {
+    "institution": "Michigan Technological University",
+    "domain": "mtu.edu",
+    "state": "MI",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "Middle Tennessee State University",
+    "domain": "mtsu.edu",
+    "state": "TN",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 2,
+    "total_pages": 18,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 12.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Minnesota State Colleges and Universities",
+    "domain": "minnstate.edu",
+    "state": "MN",
+    "sector": "edu",
+    "carnegie_or_type": "Public System",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 50.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "Mississippi State University",
+    "domain": "msstate.edu",
+    "state": "MS",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 66,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 99.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.2-21"
+    ]
+  },
+  {
+    "institution": "Montana State University Billings",
+    "domain": "msubillings.edu",
+    "state": "MT",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 3,
+    "total_pages": 4,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 60.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.1-3"
+    ]
+  },
+  {
+    "institution": "Montana Tech",
+    "domain": "mtech.edu",
+    "state": "MT",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 3,
+    "total_pages": 8,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-5"
+    ]
+  },
+  {
+    "institution": "Montclair State University",
+    "domain": "montclair.edu",
+    "state": "NJ",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 62.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "Montgomery College",
+    "domain": "montgomerycollege.edu",
+    "state": "MD",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 23,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 68.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.4.2-1",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "New Jersey Institute of Technology",
+    "domain": "njit.edu",
+    "state": "NJ",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 103,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 91.6,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "New Mexico Tech",
+    "domain": "nmt.edu",
+    "state": "NM",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 4,
+    "total_pages": 72,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-30"
+    ]
+  },
+  {
+    "institution": "North Dakota State University",
+    "domain": "ndsu.edu",
+    "state": "ND",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 2,
+    "total_pages": 4,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 69.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.21.7-1"
+    ]
+  },
+  {
+    "institution": "Northern Illinois University",
+    "domain": "niu.edu",
+    "state": "IL",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 55,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 97.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Northern Kentucky University",
+    "domain": "nku.edu",
+    "state": "KY",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 1,
+    "total_pages": 8,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 85.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Northern Virginia Community College",
+    "domain": "nvcc.edu",
+    "state": "VA",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 10,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "Old Dominion University",
+    "domain": "odu.edu",
+    "state": "VA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 167,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 99.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-2"
+    ]
+  },
+  {
+    "institution": "Oregon State University",
+    "domain": "oregonstate.edu",
+    "state": "OR",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 3,
+    "total_pages": 7,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 25.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Pennsylvania State University",
+    "domain": "psu.edu",
+    "state": "PA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 3,
+    "total_pages": 17,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-10"
+    ]
+  },
+  {
+    "institution": "Pima Community College",
+    "domain": "pima.edu",
+    "state": "AZ",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 40,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 96.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Plymouth State University",
+    "domain": "plymouth.edu",
+    "state": "NH",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 4,
+    "total_pages": 5,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 87.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.1-10"
+    ]
+  },
+  {
+    "institution": "Portland Community College",
+    "domain": "pcc.edu",
+    "state": "OR",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 8,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 42.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.5-1",
+      "ISO_14289_1:5-1",
+      "ISO_14289_1:7.1-5"
+    ]
+  },
+  {
+    "institution": "Rochester Institute of Technology",
+    "domain": "rit.edu",
+    "state": "NY",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Private",
+    "sample_pdfs": 4,
+    "total_pages": 4,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 97.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.2-43"
+    ]
+  },
+  {
+    "institution": "Rowan University",
+    "domain": "rowan.edu",
+    "state": "NJ",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 3,
+    "total_pages": 5,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 25.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-10",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Salt Lake Community College",
+    "domain": "slcc.edu",
+    "state": "UT",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 31,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 97.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "San Jose State University",
+    "domain": "sjsu.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 1,
+    "total_pages": 60,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 98.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.1-2",
+      "ISO_14289_1:7.1-1"
+    ]
+  },
+  {
+    "institution": "Santa Monica College",
+    "domain": "smc.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 10,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 77.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.4-1",
+      "ISO_14289_1:7.2-34"
+    ]
+  },
+  {
+    "institution": "Section508.gov (GSA)",
+    "domain": "section508.gov",
+    "state": "DC",
+    "sector": "gov",
+    "carnegie_or_type": "Federal Accessibility",
+    "sample_pdfs": 4,
+    "total_pages": 4,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "Shepherd University",
+    "domain": "shepherd.edu",
+    "state": "WV",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 3,
+    "total_pages": 5,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 27.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-10",
+      "ISO_14289_1:7.1-10",
+      "ISO_14289_1:7.1-3"
+    ]
+  },
+  {
+    "institution": "South Dakota Mines",
+    "domain": "sdsmt.edu",
+    "state": "SD",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 4,
+    "total_pages": 5,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 58.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.1-2",
+      "ISO_14289_1:7.1-1"
+    ]
+  },
+  {
+    "institution": "South Dakota State University",
+    "domain": "sdstate.edu",
+    "state": "SD",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 28,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 19.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.5-1",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Southern Illinois University",
+    "domain": "siu.edu",
+    "state": "IL",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 1,
+    "total_pages": 14,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "Southern Maine Community College",
+    "domain": "smccme.edu",
+    "state": "ME",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 6,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 70.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "State of Connecticut Portal",
+    "domain": "ct.gov",
+    "state": "CT",
+    "sector": "gov",
+    "carnegie_or_type": "State Government",
+    "sample_pdfs": 3,
+    "total_pages": 9,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 21.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-1",
+      "ISO_14289_1:7.1-2",
+      "ISO_14289_1:7.2-10"
+    ]
+  },
+  {
+    "institution": "State of Maryland Portal",
+    "domain": "maryland.gov",
+    "state": "MD",
+    "sector": "gov",
+    "carnegie_or_type": "State Government",
+    "sample_pdfs": 1,
+    "total_pages": 5,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.4-1",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "State of New Jersey Portal",
+    "domain": "nj.gov",
+    "state": "NJ",
+    "sector": "gov",
+    "carnegie_or_type": "State Government",
+    "sample_pdfs": 1,
+    "total_pages": 6,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 89.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "State of New Mexico Portal",
+    "domain": "nm.gov",
+    "state": "NM",
+    "sector": "gov",
+    "carnegie_or_type": "State Government",
+    "sample_pdfs": 2,
+    "total_pages": 14,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "State of New York Portal",
+    "domain": "ny.gov",
+    "state": "NY",
+    "sector": "gov",
+    "carnegie_or_type": "State Government",
+    "sample_pdfs": 4,
+    "total_pages": 33,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-1"
+    ]
+  },
+  {
+    "institution": "State of Oregon Portal",
+    "domain": "oregon.gov",
+    "state": "OR",
+    "sector": "gov",
+    "carnegie_or_type": "State Government",
+    "sample_pdfs": 1,
+    "total_pages": 5,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 57.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.1-10"
+    ]
+  },
+  {
+    "institution": "State of Texas Portal",
+    "domain": "texas.gov",
+    "state": "TX",
+    "sector": "gov",
+    "carnegie_or_type": "State Government",
+    "sample_pdfs": 1,
+    "total_pages": 20,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 61.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.1-3"
+    ]
+  },
+  {
+    "institution": "Stony Brook University (SUNY)",
+    "domain": "stonybrook.edu",
+    "state": "NY",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 22,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 98.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.2-30"
+    ]
+  },
+  {
+    "institution": "Temple University",
+    "domain": "temple.edu",
+    "state": "PA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 2,
+    "total_pages": 34,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 82.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Tennessee Tech University",
+    "domain": "tntech.edu",
+    "state": "TN",
+    "sector": "edu",
+    "carnegie_or_type": "Doctoral Public",
+    "sample_pdfs": 4,
+    "total_pages": 12,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 97.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "Texas A&M University",
+    "domain": "tamu.edu",
+    "state": "TX",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 2,
+    "total_pages": 14,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 68.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.1-3"
+    ]
+  },
+  {
+    "institution": "Texas Tech University",
+    "domain": "ttu.edu",
+    "state": "TX",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 3,
+    "total_pages": 13,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 1,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.1-9",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "Towson University",
+    "domain": "towson.edu",
+    "state": "MD",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 4,
+    "total_pages": 208,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 86.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Troy University",
+    "domain": "troy.edu",
+    "state": "AL",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 3,
+    "total_pages": 10,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 98.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.21.4.1-1"
+    ]
+  },
+  {
+    "institution": "U.S. Access Board",
+    "domain": "access-board.gov",
+    "state": "DC",
+    "sector": "gov",
+    "carnegie_or_type": "Federal Government",
+    "sample_pdfs": 4,
+    "total_pages": 52,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 59.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "University of Alabama at Birmingham",
+    "domain": "uab.edu",
+    "state": "AL",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 3,
+    "total_pages": 74,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.4-1"
+    ]
+  },
+  {
+    "institution": "University of Alaska Anchorage",
+    "domain": "uaa.alaska.edu",
+    "state": "AK",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 3,
+    "total_pages": 5,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 95.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.21.7-1"
+    ]
+  },
+  {
+    "institution": "University of Alaska Fairbanks",
+    "domain": "uaf.edu",
+    "state": "AK",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 2,
+    "total_pages": 4,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 22.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.7-1",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "University of Alaska Southeast",
+    "domain": "uas.alaska.edu",
+    "state": "AK",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 4,
+    "total_pages": 4,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 91.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.4-1"
+    ]
+  },
+  {
+    "institution": "University of Alaska System",
+    "domain": "alaska.edu",
+    "state": "AK",
+    "sector": "edu",
+    "carnegie_or_type": "Public System",
+    "sample_pdfs": 1,
+    "total_pages": 19,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 96.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-2"
+    ]
+  },
+  {
+    "institution": "University of Arkansas",
+    "domain": "uark.edu",
+    "state": "AR",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 4,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 25.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.1-1",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "University of Arkansas at Little Rock",
+    "domain": "ualr.edu",
+    "state": "AR",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 3,
+    "total_pages": 11,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 98.6,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.3-1"
+    ]
+  },
+  {
+    "institution": "University of California Davis",
+    "domain": "ucdavis.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 49.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.2-33"
+    ]
+  },
+  {
+    "institution": "University of California Los Angeles",
+    "domain": "ucla.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 4,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:6.2-1"
+    ]
+  },
+  {
+    "institution": "University of California Riverside",
+    "domain": "ucr.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 66.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-10",
+      "ISO_14289_1:7.21.4.1-1",
+      "ISO_14289_1:7.1-8"
+    ]
+  },
+  {
+    "institution": "University of California San Diego",
+    "domain": "ucsd.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 2,
+    "total_pages": 71,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.5-1",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "University of California Santa Barbara",
+    "domain": "ucsb.edu",
+    "state": "CA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 57.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "University of Central Arkansas",
+    "domain": "uca.edu",
+    "state": "AR",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 4,
+    "total_pages": 14,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 99.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.21.7-1"
+    ]
+  },
+  {
+    "institution": "University of Central Florida",
+    "domain": "ucf.edu",
+    "state": "FL",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 19,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 58.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "University of Colorado Denver",
+    "domain": "ucdenver.edu",
+    "state": "CO",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 5,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 53.6,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "University of Denver",
+    "domain": "du.edu",
+    "state": "CO",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Private",
+    "sample_pdfs": 1,
+    "total_pages": 3,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 93.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-1",
+      "ISO_14289_1:7.1-2"
+    ]
+  },
+  {
+    "institution": "University of Florida",
+    "domain": "ufl.edu",
+    "state": "FL",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 2,
+    "total_pages": 31,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 50.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.5-1",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "University of Hawaii at Hilo",
+    "domain": "hilo.hawaii.edu",
+    "state": "HI",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 4,
+    "total_pages": 36,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 2,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.21.4.1-1"
+    ]
+  },
+  {
+    "institution": "University of Houston",
+    "domain": "uh.edu",
+    "state": "TX",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 3,
+    "total_pages": 7,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "University of Iowa",
+    "domain": "uiowa.edu",
+    "state": "IA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 75.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "University of Louisiana at Lafayette",
+    "domain": "louisiana.edu",
+    "state": "LA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 3,
+    "total_pages": 3,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 57.1,
+    "top_failure_rules": [
+      "ISO_14289_1:5-1",
+      "ISO_14289_1:7.2-42",
+      "ISO_14289_1:7.1-9"
+    ]
+  },
+  {
+    "institution": "University of Louisville",
+    "domain": "louisville.edu",
+    "state": "KY",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 62.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.1-3"
+    ]
+  },
+  {
+    "institution": "University of Maine System",
+    "domain": "maine.edu",
+    "state": "ME",
+    "sector": "edu",
+    "carnegie_or_type": "Public System",
+    "sample_pdfs": 1,
+    "total_pages": 2,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 37.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.1-1",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "University of Maryland Baltimore County",
+    "domain": "umbc.edu",
+    "state": "MD",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 47,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "University of Maryland College Park",
+    "domain": "umd.edu",
+    "state": "MD",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 3,
+    "total_pages": 25,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 42.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "University of Massachusetts Boston",
+    "domain": "umb.edu",
+    "state": "MA",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 13,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 83.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:5-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "University of Memphis",
+    "domain": "memphis.edu",
+    "state": "TN",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 4,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-10"
+    ]
+  },
+  {
+    "institution": "University of Mississippi",
+    "domain": "olemiss.edu",
+    "state": "MS",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 3,
+    "total_pages": 30,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 64.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.2-34"
+    ]
+  },
+  {
+    "institution": "University of Missouri-St. Louis",
+    "domain": "umsl.edu",
+    "state": "MO",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 2,
+    "total_pages": 18,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 15.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-33"
+    ]
+  },
+  {
+    "institution": "University of Montana",
+    "domain": "umt.edu",
+    "state": "MT",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.1-9"
+    ]
+  },
+  {
+    "institution": "University of Nebraska at Kearney",
+    "domain": "unk.edu",
+    "state": "NE",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 2,
+    "total_pages": 52,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 98.5,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "University of Nebraska Omaha",
+    "domain": "unomaha.edu",
+    "state": "NE",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 91.4,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.1-9"
+    ]
+  },
+  {
+    "institution": "University of Nebraska-Lincoln",
+    "domain": "unl.edu",
+    "state": "NE",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 58.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "University of Nevada Las Vegas",
+    "domain": "unlv.edu",
+    "state": "NV",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 8,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 38.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.5-1"
+    ]
+  },
+  {
+    "institution": "University of New Hampshire",
+    "domain": "unh.edu",
+    "state": "NH",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 16,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 95.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "University of New Mexico",
+    "domain": "unm.edu",
+    "state": "NM",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 60.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-9",
+      "ISO_14289_1:5-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "University of North Carolina at Charlotte",
+    "domain": "charlotte.edu",
+    "state": "NC",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 2,
+    "total_pages": 2,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 50.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.5-1"
+    ]
+  },
+  {
+    "institution": "University of North Dakota",
+    "domain": "und.edu",
+    "state": "ND",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 39,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 94.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.3-1"
+    ]
+  },
+  {
+    "institution": "University of North Texas",
+    "domain": "unt.edu",
+    "state": "TX",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 33,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 96.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:5-1",
+      "ISO_14289_1:7.3-1"
+    ]
+  },
+  {
+    "institution": "University of Northern Colorado",
+    "domain": "unco.edu",
+    "state": "CO",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 32,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 91.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "University of Northern Iowa",
+    "domain": "uni.edu",
+    "state": "IA",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 2,
+    "total_pages": 3,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 69.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-9",
+      "ISO_14289_1:5-1",
+      "ISO_14289_1:7.3-1"
+    ]
+  },
+  {
+    "institution": "University of Oklahoma",
+    "domain": "ou.edu",
+    "state": "OK",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 25,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.3-1"
+    ]
+  },
+  {
+    "institution": "University of Rhode Island",
+    "domain": "uri.edu",
+    "state": "RI",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 54,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 98.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "University of South Alabama",
+    "domain": "southalabama.edu",
+    "state": "AL",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 43,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 2,
+    "tier1_autofix_pct": 87.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.21.4.1-1",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "University of South Carolina",
+    "domain": "sc.edu",
+    "state": "SC",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 11,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 50.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "University of South Dakota",
+    "domain": "usd.edu",
+    "state": "SD",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 12,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 1,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 22.7,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-2",
+      "ISO_14289_1:7.5-1",
+      "ISO_14289_1:7.21.4.1-1"
+    ]
+  },
+  {
+    "institution": "University of Southern Mississippi",
+    "domain": "usm.edu",
+    "state": "MS",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 2,
+    "total_pages": 15,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 87.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "University of Toledo",
+    "domain": "utoledo.edu",
+    "state": "OH",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 50,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 84.2,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "University of Utah",
+    "domain": "utah.edu",
+    "state": "UT",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 8,
+    "tagged_pdfs": 3,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 97.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.5-1"
+    ]
+  },
+  {
+    "institution": "University of Wisconsin-Madison",
+    "domain": "wisc.edu",
+    "state": "WI",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 2,
+    "total_pages": 2,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 60.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "University of Wisconsin-Milwaukee",
+    "domain": "uwm.edu",
+    "state": "WI",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 1,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:5-1"
+    ]
+  },
+  {
+    "institution": "University of Wyoming",
+    "domain": "uwyo.edu",
+    "state": "WY",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 23,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 70.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.3-1",
+      "ISO_14289_1:7.18.1-2"
+    ]
+  },
+  {
+    "institution": "Utah Valley University",
+    "domain": "uvu.edu",
+    "state": "UT",
+    "sector": "edu",
+    "carnegie_or_type": "Regional Public",
+    "sample_pdfs": 4,
+    "total_pages": 14,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 51.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.5-2",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.1-3"
+    ]
+  },
+  {
+    "institution": "Valencia College",
+    "domain": "valenciacollege.edu",
+    "state": "FL",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 2,
+    "total_pages": 4,
+    "tagged_pdfs": 0,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.1,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.5-1",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Virginia Commonwealth University",
+    "domain": "vcu.edu",
+    "state": "VA",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 1,
+    "total_pages": 2,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 75.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.18.4-1",
+      "ISO_14289_1:5-1",
+      "ISO_14289_1:7.21.4.1-1"
+    ]
+  },
+  {
+    "institution": "Wayne State University",
+    "domain": "wayne.edu",
+    "state": "MI",
+    "sector": "edu",
+    "carnegie_or_type": "R1 Public",
+    "sample_pdfs": 4,
+    "total_pages": 19,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 1,
+    "tier1_autofix_pct": 97.3,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-5"
+    ]
+  },
+  {
+    "institution": "West Chester University",
+    "domain": "wcupa.edu",
+    "state": "PA",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 2,
+    "total_pages": 6,
+    "tagged_pdfs": 1,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 94.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.21.4.2-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Western Kentucky University",
+    "domain": "wku.edu",
+    "state": "KY",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 4,
+    "total_pages": 7,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 97.9,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.18.4-1"
+    ]
+  },
+  {
+    "institution": "Western Michigan University",
+    "domain": "wmich.edu",
+    "state": "MI",
+    "sector": "edu",
+    "carnegie_or_type": "R2 Public",
+    "sample_pdfs": 4,
+    "total_pages": 4,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 99.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.21.4.2-2"
+    ]
+  },
+  {
+    "institution": "Western Wyoming Community College",
+    "domain": "westernwyoming.edu",
+    "state": "WY",
+    "sector": "edu",
+    "carnegie_or_type": "Community College",
+    "sample_pdfs": 4,
+    "total_pages": 5,
+    "tagged_pdfs": 4,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 92.8,
+    "top_failure_rules": [
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:7.18.1-2",
+      "ISO_14289_1:7.18.5-2"
+    ]
+  },
+  {
+    "institution": "Winona State University",
+    "domain": "winona.edu",
+    "state": "MN",
+    "sector": "edu",
+    "carnegie_or_type": "Master Public",
+    "sample_pdfs": 4,
+    "total_pages": 5,
+    "tagged_pdfs": 2,
+    "ua1_compliant_pdfs": 0,
+    "wcag_contrast_issue_pdfs": 0,
+    "tier1_autofix_pct": 100.0,
+    "top_failure_rules": [
+      "ISO_14289_1:7.2-34",
+      "ISO_14289_1:7.1-3",
+      "ISO_14289_1:5-1"
+    ]
+  }
+]

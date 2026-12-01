@@ -1,0 +1,336 @@
+institution,domain,state,sector,carnegie_or_type
+The Ohio State University,osu.edu,OH,edu,R1 Public
+Ohio University,ohio.edu,OH,edu,R1 Public
+University of Washington,washington.edu,WA,edu,R1 Public
+University of Illinois Chicago,uic.edu,IL,edu,R1 Public
+Virginia Tech,vt.edu,VA,edu,R1 Public
+University of Alaska Fairbanks,uaf.edu,AK,edu,R2 Public
+University of Alabama,ua.edu,AL,edu,R1 Public
+University of Arkansas,uark.edu,AR,edu,R1 Public
+Arizona State University,asu.edu,AZ,edu,R1 Public
+University of California Berkeley,berkeley.edu,CA,edu,R1 Public
+University of Colorado Boulder,colorado.edu,CO,edu,R1 Public
+University of Connecticut,uconn.edu,CT,edu,R1 Public
+University of the District of Columbia,udc.edu,DC,edu,HBCU Public
+University of Delaware,udel.edu,DE,edu,R1 Public
+University of Florida,ufl.edu,FL,edu,R1 Public
+University of Georgia,uga.edu,GA,edu,R1 Public
+University of Hawaii at Manoa,hawaii.edu,HI,edu,R1 Public
+University of Iowa,uiowa.edu,IA,edu,R1 Public
+University of Idaho,uidaho.edu,ID,edu,R2 Public
+University of Illinois Urbana-Champaign,illinois.edu,IL,edu,R1 Public
+Indiana University Bloomington,indiana.edu,IN,edu,R1 Public
+University of Kansas,ku.edu,KS,edu,R1 Public
+University of Kentucky,uky.edu,KY,edu,R1 Public
+Louisiana State University,lsu.edu,LA,edu,R1 Public
+University of Massachusetts Amherst,umass.edu,MA,edu,R1 Public
+University of Maryland College Park,umd.edu,MD,edu,R1 Public
+University of Maine,umaine.edu,ME,edu,R1 Public
+University of Michigan,umich.edu,MI,edu,R1 Public
+University of Minnesota,umn.edu,MN,edu,R1 Public
+University of Missouri,missouri.edu,MO,edu,R1 Public
+University of Mississippi,olemiss.edu,MS,edu,R1 Public
+University of Montana,umt.edu,MT,edu,R1 Public
+University of North Carolina at Chapel Hill,unc.edu,NC,edu,R1 Public
+University of North Dakota,und.edu,ND,edu,R2 Public
+University of Nebraska-Lincoln,unl.edu,NE,edu,R1 Public
+University of New Hampshire,unh.edu,NH,edu,R1 Public
+Rutgers University,rutgers.edu,NJ,edu,R1 Public
+University of New Mexico,unm.edu,NM,edu,R1 Public
+University of Nevada Las Vegas,unlv.edu,NV,edu,R1 Public
+University at Buffalo (SUNY),buffalo.edu,NY,edu,R1 Public
+University of Cincinnati,uc.edu,OH,edu,R1 Public
+University of Oklahoma,ou.edu,OK,edu,R1 Public
+University of Oregon,uoregon.edu,OR,edu,R1 Public
+Pennsylvania State University,psu.edu,PA,edu,R1 Public
+University of Rhode Island,uri.edu,RI,edu,R2 Public
+University of South Carolina,sc.edu,SC,edu,R1 Public
+University of South Dakota,usd.edu,SD,edu,R2 Public
+University of Tennessee Knoxville,utk.edu,TN,edu,R1 Public
+University of Texas at Austin,utexas.edu,TX,edu,R1 Public
+University of Utah,utah.edu,UT,edu,R1 Public
+University of Virginia,virginia.edu,VA,edu,R1 Public
+University of Vermont,uvm.edu,VT,edu,R2 Public
+Washington State University,wsu.edu,WA,edu,R1 Public
+University of Wisconsin-Madison,wisc.edu,WI,edu,R1 Public
+West Virginia University,wvu.edu,WV,edu,R1 Public
+University of Wyoming,uwyo.edu,WY,edu,R2 Public
+University of Alaska Anchorage,uaa.alaska.edu,AK,edu,Master Public
+Auburn University,auburn.edu,AL,edu,R1 Public
+Arkansas State University,astate.edu,AR,edu,R2 Public
+University of Arizona,arizona.edu,AZ,edu,R1 Public
+University of California Los Angeles,ucla.edu,CA,edu,R1 Public
+Colorado State University,colostate.edu,CO,edu,R1 Public
+Central Connecticut State University,ccsu.edu,CT,edu,Master Public
+George Washington University,gwu.edu,DC,edu,R1 Private
+Delaware State University,desu.edu,DE,edu,HBCU Public
+Florida State University,fsu.edu,FL,edu,R1 Public
+Georgia Institute of Technology,gatech.edu,GA,edu,R1 Public
+University of Hawaii at Hilo,hilo.hawaii.edu,HI,edu,Regional Public
+Iowa State University,iastate.edu,IA,edu,R1 Public
+Boise State University,boisestate.edu,ID,edu,R2 Public
+Illinois State University,illinoisstate.edu,IL,edu,R2 Public
+Purdue University,purdue.edu,IN,edu,R1 Public
+Kansas State University,k-state.edu,KS,edu,R1 Public
+University of Louisville,louisville.edu,KY,edu,R1 Public
+University of Louisiana at Lafayette,louisiana.edu,LA,edu,R1 Public
+University of Massachusetts Boston,umb.edu,MA,edu,R2 Public
+University of Maryland Baltimore County,umbc.edu,MD,edu,R1 Public
+University of Southern Maine,usm.maine.edu,ME,edu,Master Public
+Michigan State University,msu.edu,MI,edu,R1 Public
+Minnesota State University Mankato,mnsu.edu,MN,edu,Master Public
+Missouri State University,missouristate.edu,MO,edu,Master Public
+Mississippi State University,msstate.edu,MS,edu,R1 Public
+Montana State University,montana.edu,MT,edu,R1 Public
+North Carolina State University,ncsu.edu,NC,edu,R1 Public
+North Dakota State University,ndsu.edu,ND,edu,R1 Public
+University of Nebraska Omaha,unomaha.edu,NE,edu,R2 Public
+Keene State College,keene.edu,NH,edu,Regional Public
+New Jersey Institute of Technology,njit.edu,NJ,edu,R1 Public
+New Mexico State University,nmsu.edu,NM,edu,R2 Public
+University of Nevada Reno,unr.edu,NV,edu,R1 Public
+Stony Brook University (SUNY),stonybrook.edu,NY,edu,R1 Public
+Miami University,miamioh.edu,OH,edu,R2 Public
+Oklahoma State University,okstate.edu,OK,edu,R1 Public
+Oregon State University,oregonstate.edu,OR,edu,R1 Public
+University of Pittsburgh,pitt.edu,PA,edu,R1 Public
+Rhode Island College,ric.edu,RI,edu,Master Public
+Clemson University,clemson.edu,SC,edu,R1 Public
+South Dakota State University,sdstate.edu,SD,edu,R2 Public
+University of Memphis,memphis.edu,TN,edu,R1 Public
+Texas A&M University,tamu.edu,TX,edu,R1 Public
+Utah State University,usu.edu,UT,edu,R1 Public
+George Mason University,gmu.edu,VA,edu,R1 Public
+Vermont State University,vermontstate.edu,VT,edu,Regional Public
+Western Washington University,wwu.edu,WA,edu,Master Public
+University of Wisconsin-Milwaukee,uwm.edu,WI,edu,R1 Public
+Marshall University,marshall.edu,WV,edu,R2 Public
+Laramie County Community College,lccc.wy.edu,WY,edu,Community College
+University of Alaska Southeast,uas.alaska.edu,AK,edu,Regional Public
+University of Alabama at Birmingham,uab.edu,AL,edu,R1 Public
+University of Central Arkansas,uca.edu,AR,edu,Master Public
+Northern Arizona University,nau.edu,AZ,edu,R2 Public
+University of California San Diego,ucsd.edu,CA,edu,R1 Public
+University of Colorado Denver,ucdenver.edu,CO,edu,R1 Public
+Southern Connecticut State University,southernct.edu,CT,edu,Master Public
+Georgetown University,georgetown.edu,DC,edu,R1 Private
+Delaware Technical Community College,dtcc.edu,DE,edu,Community College
+University of Central Florida,ucf.edu,FL,edu,R1 Public
+Georgia State University,gsu.edu,GA,edu,R1 Public
+Kapiolani Community College,kapiolani.hawaii.edu,HI,edu,Community College
+University of Northern Iowa,uni.edu,IA,edu,Master Public
+Idaho State University,isu.edu,ID,edu,R2 Public
+Northern Illinois University,niu.edu,IL,edu,R2 Public
+Ball State University,bsu.edu,IN,edu,R2 Public
+Wichita State University,wichita.edu,KS,edu,R2 Public
+Western Kentucky University,wku.edu,KY,edu,Master Public
+Louisiana Tech University,latech.edu,LA,edu,R2 Public
+University of Massachusetts Lowell,uml.edu,MA,edu,R2 Public
+Towson University,towson.edu,MD,edu,Master Public
+University of Maine System,maine.edu,ME,edu,Public System
+Wayne State University,wayne.edu,MI,edu,R1 Public
+St. Cloud State University,stcloudstate.edu,MN,edu,Master Public
+Missouri University of Science and Technology,mst.edu,MO,edu,R2 Public
+University of Southern Mississippi,usm.edu,MS,edu,R1 Public
+Montana Tech,mtech.edu,MT,edu,Regional Public
+University of North Carolina at Charlotte,charlotte.edu,NC,edu,R2 Public
+Minot State University,minotstateu.edu,ND,edu,Regional Public
+University of Nebraska at Kearney,unk.edu,NE,edu,Master Public
+Plymouth State University,plymouth.edu,NH,edu,Master Public
+Montclair State University,montclair.edu,NJ,edu,R2 Public
+New Mexico Tech,nmt.edu,NM,edu,Regional Public
+College of Southern Nevada,csn.edu,NV,edu,Community College
+Binghamton University (SUNY),binghamton.edu,NY,edu,R1 Public
+Kent State University,kent.edu,OH,edu,R1 Public
+University of Central Oklahoma,uco.edu,OK,edu,Master Public
+Portland State University,pdx.edu,OR,edu,R2 Public
+Temple University,temple.edu,PA,edu,R1 Public
+Community College of Rhode Island,ccri.edu,RI,edu,Community College
+College of Charleston,cofc.edu,SC,edu,Master Public
+South Dakota Mines,sdsmt.edu,SD,edu,Regional Public
+Middle Tennessee State University,mtsu.edu,TN,edu,R2 Public
+University of Houston,uh.edu,TX,edu,R1 Public
+Utah Valley University,uvu.edu,UT,edu,Regional Public
+Virginia Commonwealth University,vcu.edu,VA,edu,R1 Public
+Community College of Vermont,ccv.edu,VT,edu,Community College
+Eastern Washington University,ewu.edu,WA,edu,Master Public
+University of Wisconsin-La Crosse,uwlax.edu,WI,edu,Master Public
+Fairmont State University,fairmontstate.edu,WV,edu,Regional Public
+Casper College,caspercollege.edu,WY,edu,Community College
+University of Alaska System,alaska.edu,AK,edu,Public System
+University of South Alabama,southalabama.edu,AL,edu,R2 Public
+University of Arkansas at Little Rock,ualr.edu,AR,edu,R2 Public
+Maricopa Community Colleges,maricopa.edu,AZ,edu,Community College System
+University of California Davis,ucdavis.edu,CA,edu,R1 Public
+Colorado School of Mines,mines.edu,CO,edu,R1 Public
+Eastern Connecticut State University,easternct.edu,CT,edu,Master Public
+American University,american.edu,DC,edu,R2 Private
+State of Delaware Portal,delaware.gov,DE,gov,State Government
+University of South Florida,usf.edu,FL,edu,R1 Public
+Kennesaw State University,kennesaw.edu,GA,edu,R2 Public
+State of Hawaii Portal,hawaii.gov,HI,gov,State Government
+Des Moines Area Community College,dmacc.edu,IA,edu,Community College
+College of Western Idaho,cwi.edu,ID,edu,Community College
+Southern Illinois University,siu.edu,IL,edu,R2 Public
+Indiana State University,indstate.edu,IN,edu,Doctoral Public
+Johnson County Community College,jccc.edu,KS,edu,Community College
+Eastern Kentucky University,eku.edu,KY,edu,Master Public
+University of New Orleans,uno.edu,LA,edu,R2 Public
+Bridgewater State University,bridgew.edu,MA,edu,Master Public
+Morgan State University,morgan.edu,MD,edu,HBCU R2 Public
+Southern Maine Community College,smccme.edu,ME,edu,Community College
+Western Michigan University,wmich.edu,MI,edu,R2 Public
+Winona State University,winona.edu,MN,edu,Master Public
+University of Missouri-Kansas City,umkc.edu,MO,edu,R2 Public
+Jackson State University,jsums.edu,MS,edu,HBCU R2 Public
+Montana State University Billings,msubillings.edu,MT,edu,Regional Public
+East Carolina University,ecu.edu,NC,edu,R2 Public
+Bismarck State College,bismarckstate.edu,ND,edu,Community College
+Metropolitan Community College,mccneb.edu,NE,edu,Community College
+Community College System of NH,ccsnh.edu,NH,edu,Community College System
+Rowan University,rowan.edu,NJ,edu,R2 Public
+Central New Mexico Community College,cnm.edu,NM,edu,Community College
+Truckee Meadows Community College,tmcc.edu,NV,edu,Community College
+University at Albany (SUNY),albany.edu,NY,edu,R1 Public
+Bowling Green State University,bgsu.edu,OH,edu,R2 Public
+Tulsa Community College,tulsacc.edu,OK,edu,Community College
+Portland Community College,pcc.edu,OR,edu,Community College
+West Chester University,wcupa.edu,PA,edu,Master Public
+State of Rhode Island Portal,ri.gov,RI,gov,State Government
+Coastal Carolina University,coastal.edu,SC,edu,Master Public
+Black Hills State University,bhsu.edu,SD,edu,Regional Public
+East Tennessee State University,etsu.edu,TN,edu,R2 Public
+Texas Tech University,ttu.edu,TX,edu,R1 Public
+Weber State University,weber.edu,UT,edu,Master Public
+James Madison University,jmu.edu,VA,edu,R2 Public
+State of Vermont Portal,vermont.gov,VT,gov,State Government
+Central Washington University,cwu.edu,WA,edu,Master Public
+University of Wisconsin-Eau Claire,uwec.edu,WI,edu,Master Public
+Shepherd University,shepherd.edu,WV,edu,Regional Public
+Western Wyoming Community College,westernwyoming.edu,WY,edu,Community College
+State of Alaska Portal,alaska.gov,AK,gov,State Government
+Troy University,troy.edu,AL,edu,Master Public
+State of Arkansas Portal,arkansas.gov,AR,gov,State Government
+Pima Community College,pima.edu,AZ,edu,Community College
+University of California Irvine,uci.edu,CA,edu,R1 Public
+University of Northern Colorado,unco.edu,CO,edu,R2 Public
+CT State Community College,ctstate.edu,CT,edu,Community College
+District of Columbia Government,dc.gov,DC,gov,Municipal Government
+Florida International University,fiu.edu,FL,edu,R1 Public
+Georgia Southern University,georgiasouthern.edu,GA,edu,R2 Public
+City and County of Honolulu,honolulu.gov,HI,gov,Municipal Government
+State of Iowa Portal,iowa.gov,IA,gov,State Government
+State of Idaho Portal,idaho.gov,ID,gov,State Government
+College of DuPage,cod.edu,IL,edu,Community College
+Ivy Tech Community College,ivytech.edu,IN,edu,Community College
+State of Kansas Portal,kansas.gov,KS,gov,State Government
+Northern Kentucky University,nku.edu,KY,edu,Master Public
+State of Louisiana Portal,louisiana.gov,LA,gov,State Government
+Bunker Hill Community College,bhcc.edu,MA,edu,Community College
+Montgomery College,montgomerycollege.edu,MD,edu,Community College
+State of Maine Portal,maine.gov,ME,gov,State Government
+Michigan Technological University,mtu.edu,MI,edu,R2 Public
+Minnesota State Colleges and Universities,minnstate.edu,MN,edu,Public System
+University of Missouri-St. Louis,umsl.edu,MO,edu,R2 Public
+State of Mississippi Portal,ms.gov,MS,gov,State Government
+State of Montana Portal,mt.gov,MT,gov,State Government
+Appalachian State University,appstate.edu,NC,edu,Master Public
+State of North Dakota Portal,nd.gov,ND,gov,State Government
+State of Nebraska Portal,nebraska.gov,NE,gov,State Government
+State of New Hampshire Portal,nh.gov,NH,gov,State Government
+The College of New Jersey,tcnj.edu,NJ,edu,Master Public
+State of New Mexico Portal,nm.gov,NM,gov,State Government
+State of Nevada Portal,nv.gov,NV,gov,State Government
+City University of New York (CUNY),cuny.edu,NY,edu,Public System
+University of Toledo,utoledo.edu,OH,edu,R2 Public
+State of Oklahoma Portal,oklahoma.gov,OK,gov,State Government
+State of Oregon Portal,oregon.gov,OR,gov,State Government
+Community College of Philadelphia,ccp.edu,PA,edu,Community College
+State of South Carolina Portal,sc.gov,SC,gov,State Government
+State of South Dakota Portal,sd.gov,SD,gov,State Government
+Tennessee Tech University,tntech.edu,TN,edu,Doctoral Public
+University of North Texas,unt.edu,TX,edu,R1 Public
+Salt Lake Community College,slcc.edu,UT,edu,Community College
+Old Dominion University,odu.edu,VA,edu,R1 Public
+Bellevue College,bellevuecollege.edu,WA,edu,Community College
+Madison Area Technical College,madisoncollege.edu,WI,edu,Community College
+State of West Virginia Portal,wv.gov,WV,gov,State Government
+State of Wyoming Portal,wyo.gov,WY,gov,State Government
+Municipality of Anchorage,muni.org,AK,gov,Municipal Government
+State of Alabama Portal,alabama.gov,AL,gov,State Government
+State of Arizona Portal,az.gov,AZ,gov,State Government
+University of California Santa Barbara,ucsb.edu,CA,edu,R1 Public
+University of Denver,du.edu,CO,edu,R1 Private
+State of Connecticut Portal,ct.gov,CT,gov,State Government
+Section508.gov (GSA),section508.gov,DC,gov,Federal Accessibility
+Florida Atlantic University,fau.edu,FL,edu,R2 Public
+State of Georgia Portal,georgia.gov,GA,gov,State Government
+City of Boise,cityofboise.org,ID,gov,Municipal Government
+State of Illinois Portal,illinois.gov,IL,gov,State Government
+State of Indiana Portal,in.gov,IN,gov,State Government
+Commonwealth of Kentucky Portal,ky.gov,KY,gov,State Government
+Commonwealth of Massachusetts,mass.gov,MA,gov,State Government
+State of Maryland Portal,maryland.gov,MD,gov,State Government
+Grand Valley State University,gvsu.edu,MI,edu,Master Public
+State of Minnesota Portal,mn.gov,MN,gov,State Government
+State of Missouri Portal,mo.gov,MO,gov,State Government
+Wake Technical Community College,waketech.edu,NC,edu,Community College
+State of New Jersey Portal,nj.gov,NJ,gov,State Government
+SUNY System Administration,suny.edu,NY,edu,Public System
+Cleveland State University,csuohio.edu,OH,edu,R2 Public
+City of Portland,portland.gov,OR,gov,Municipal Government
+Commonwealth of Pennsylvania,pa.gov,PA,gov,State Government
+State of Tennessee Portal,tn.gov,TN,gov,State Government
+University of Texas at Dallas,utdallas.edu,TX,edu,R1 Public
+State of Utah Portal,utah.gov,UT,gov,State Government
+William & Mary,wm.edu,VA,edu,R2 Public
+State of Washington Portal,wa.gov,WA,gov,State Government
+State of Wisconsin Portal,wisconsin.gov,WI,gov,State Government
+City of Phoenix,phoenix.gov,AZ,gov,Municipal Government
+University of California Santa Cruz,ucsc.edu,CA,edu,R1 Public
+State of Colorado Portal,colorado.gov,CO,gov,State Government
+ADA.gov (DOJ),ada.gov,DC,gov,Federal Accessibility
+Miami Dade College,mdc.edu,FL,edu,Community College
+City of Atlanta,atlantaga.gov,GA,gov,Municipal Government
+City of Chicago,chicago.gov,IL,gov,Municipal Government
+City of Boston,boston.gov,MA,gov,Municipal Government
+Central Michigan University,cmich.edu,MI,edu,R2 Public
+City of Minneapolis,minneapolismn.gov,MN,gov,Municipal Government
+Missouri Assistive Technology,at.mo.gov,MO,gov,State Accessibility
+State of North Carolina Portal,nc.gov,NC,gov,State Government
+Rochester Institute of Technology,rit.edu,NY,edu,R2 Private
+Columbus State Community College,cscc.edu,OH,edu,Community College
+City of Philadelphia,phila.gov,PA,gov,Municipal Government
+University of Texas at San Antonio,utsa.edu,TX,edu,R1 Public
+Northern Virginia Community College,nvcc.edu,VA,edu,Community College
+City of Seattle,seattle.gov,WA,gov,Municipal Government
+University of California Riverside,ucr.edu,CA,edu,R1 Public
+City of Denver,denvergov.org,CO,gov,Municipal Government
+U.S. Access Board,access-board.gov,DC,gov,Federal Government
+Valencia College,valenciacollege.edu,FL,edu,Community College
+State of Michigan Portal,michigan.gov,MI,gov,State Government
+State of New York Portal,ny.gov,NY,gov,State Government
+State of Ohio Portal,ohio.gov,OH,gov,State Government
+Texas State University,txst.edu,TX,edu,R2 Public
+Commonwealth of Virginia,virginia.gov,VA,gov,State Government
+San Diego State University,sdsu.edu,CA,edu,R2 Public
+State of Florida Portal,myflorida.com,FL,gov,State Government
+City of New York,nyc.gov,NY,gov,Municipal Government
+Austin Community College,austincc.edu,TX,edu,Community College
+San Jose State University,sjsu.edu,CA,edu,Master Public
+City of Orlando,orlando.gov,FL,gov,Municipal Government
+SUNY Oswego,oswego.edu,NY,edu,Master's Public
+Houston Community College,hccs.edu,TX,edu,Community College
+California State University Long Beach,csulb.edu,CA,edu,Master Public
+State of Texas Portal,texas.gov,TX,gov,State Government
+California State University Fullerton,fullerton.edu,CA,edu,Master Public
+City of Austin,austintexas.gov,TX,gov,Municipal Government
+Cal Poly San Luis Obispo,calpoly.edu,CA,edu,Master Public
+University of Texas at Arlington,uta.edu,TX,edu,R1 Public
+Santa Monica College,smc.edu,CA,edu,Community College
+Irvine Valley College,ivc.edu,CA,edu,Community College
+De Anza College,deanza.edu,CA,edu,Community College
+State of California Portal,ca.gov,CA,gov,State Government
+City of San Francisco,sf.gov,CA,gov,Municipal Government
+City of Los Angeles,lacity.gov,CA,gov,Municipal Government
+City of San Diego,sandiego.gov,CA,gov,Municipal Government

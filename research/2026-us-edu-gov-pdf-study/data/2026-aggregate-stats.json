@@ -1,0 +1,841 @@
+{
+  "study_version": "2.0",
+  "generated_at": "2026-12-01T06:19:52.141116+00:00",
+  "validator_engine": "veraPDF 1.30.4 Greenfield + org.verapdf:wcag-validation (ISO 14289-1, ISO 14289-2 & WCAG 2.2 Machine-Checkable) + DocLayout-YOLO",
+  "headline": {
+    "total_pdfs": 461,
+    "total_pages": 3852,
+    "total_institutions": 160,
+    "total_states_plus_dc": 48,
+    "ua1_pass_count": 6,
+    "ua1_pass_pct": 1.3,
+    "ua1_fail_pct": 98.7,
+    "ua2_evaluated_pdfs": 460,
+    "ua2_pass_count": 0,
+    "ua2_fail_pct": 100.0,
+    "wcag22_evaluated_pdfs": 461,
+    "wcag22_pass_count": 21,
+    "wcag22_fail_pct": 95.4,
+    "tagged_pdfs": 364,
+    "tagged_pct": 79.0,
+    "untagged_pdfs": 97,
+    "ua1_total_failed_checks": 400642,
+    "ua1_tier1_autofix_checks": 392135,
+    "ua1_tier1_autofix_pct": 97.9,
+    "wcag22_semantic_findings": {
+      "tagged_pdfs_evaluated_for_contrast": 364,
+      "contrast_1_4_3_fail_pdfs": 66,
+      "contrast_1_4_3_fail_pct_of_tagged": 18.1,
+      "contrast_1_4_3_fail_pct_of_all": 14.3,
+      "contrast_1_4_3_total_failed_chunks": 2128,
+      "fontsize_1_4_4_fail_pdfs": 8,
+      "figure_bbox_1_4_10_fail_pdfs": 70
+    },
+    "yolo_untagged_findings": {
+      "audited_untagged_pdfs": 97,
+      "tables_count": 53,
+      "tables_pct": 54.6,
+      "headers_footers_count": 63,
+      "headers_footers_pct": 64.9,
+      "figures_count": 42,
+      "figures_pct": 43.3,
+      "formulas_count": 1,
+      "formulas_pct": 1.0
+    }
+  },
+  "by_sector": {
+    "edu": {
+      "institutions": 143,
+      "pdfs": 417,
+      "ua1_pass_count": 6,
+      "ua1_fail_pct": 98.6,
+      "tagged_pct": 79.1,
+      "wcag_contrast_fail_pdfs": 59,
+      "wcag_contrast_fail_pct_of_tagged": 17.9
+    },
+    "gov": {
+      "institutions": 17,
+      "pdfs": 44,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 77.3,
+      "wcag_contrast_fail_pdfs": 7,
+      "wcag_contrast_fail_pct_of_tagged": 20.6
+    }
+  },
+  "by_category": {
+    "Academic Catalogs & Calendars": {
+      "pdfs": 128,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 82.0,
+      "wcag_contrast_fail_pct_of_tagged": 9.5
+    },
+    "Financial Aid & Budgets": {
+      "pdfs": 93,
+      "ua1_fail_pct": 98.9,
+      "tagged_pct": 82.8,
+      "wcag_contrast_fail_pct_of_tagged": 22.1
+    },
+    "General Public / Brochures": {
+      "pdfs": 130,
+      "ua1_fail_pct": 97.7,
+      "tagged_pct": 72.3,
+      "wcag_contrast_fail_pct_of_tagged": 27.7
+    },
+    "Policies & Handbooks": {
+      "pdfs": 76,
+      "ua1_fail_pct": 97.4,
+      "tagged_pct": 84.2,
+      "wcag_contrast_fail_pct_of_tagged": 14.1
+    },
+    "Public Forms & Applications": {
+      "pdfs": 34,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 70.6,
+      "wcag_contrast_fail_pct_of_tagged": 16.7
+    }
+  },
+  "by_state": [
+    {
+      "state": "AK",
+      "institutions": 4,
+      "pdfs": 10,
+      "pages": 32,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 60.0,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 33.3
+    },
+    {
+      "state": "AL",
+      "institutions": 3,
+      "pdfs": 10,
+      "pages": 127,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 70.0,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 28.6
+    },
+    {
+      "state": "AR",
+      "institutions": 4,
+      "pdfs": 12,
+      "pages": 41,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 58.3,
+      "wcag_contrast_fail_pdfs": 3,
+      "wcag_contrast_fail_pct_of_tagged": 42.9
+    },
+    {
+      "state": "AZ",
+      "institutions": 1,
+      "pdfs": 4,
+      "pages": 40,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 75.0,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 33.3
+    },
+    {
+      "state": "CA",
+      "institutions": 12,
+      "pdfs": 25,
+      "pages": 190,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 68.0,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 11.8
+    },
+    {
+      "state": "CO",
+      "institutions": 6,
+      "pdfs": 13,
+      "pages": 95,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 92.3,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 16.7
+    },
+    {
+      "state": "CT",
+      "institutions": 4,
+      "pdfs": 12,
+      "pages": 60,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 58.3,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "DC",
+      "institutions": 3,
+      "pdfs": 10,
+      "pages": 60,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 90.0,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 11.1
+    },
+    {
+      "state": "FL",
+      "institutions": 6,
+      "pdfs": 17,
+      "pages": 300,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 70.6,
+      "wcag_contrast_fail_pdfs": 3,
+      "wcag_contrast_fail_pct_of_tagged": 25.0
+    },
+    {
+      "state": "GA",
+      "institutions": 1,
+      "pdfs": 4,
+      "pages": 6,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "HI",
+      "institutions": 2,
+      "pdfs": 8,
+      "pages": 54,
+      "ua1_pass_count": 4,
+      "ua1_fail_pct": 50.0,
+      "tagged_pct": 87.5,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 14.3
+    },
+    {
+      "state": "IA",
+      "institutions": 4,
+      "pdfs": 8,
+      "pages": 25,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "ID",
+      "institutions": 2,
+      "pdfs": 6,
+      "pages": 10,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 66.7,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 25.0
+    },
+    {
+      "state": "IL",
+      "institutions": 4,
+      "pdfs": 12,
+      "pages": 149,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 91.7,
+      "wcag_contrast_fail_pdfs": 4,
+      "wcag_contrast_fail_pct_of_tagged": 36.4
+    },
+    {
+      "state": "IN",
+      "institutions": 1,
+      "pdfs": 3,
+      "pages": 6,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 33.3,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "KS",
+      "institutions": 1,
+      "pdfs": 4,
+      "pages": 4,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 50.0,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 50.0
+    },
+    {
+      "state": "KY",
+      "institutions": 3,
+      "pdfs": 6,
+      "pages": 16,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 66.7,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "LA",
+      "institutions": 3,
+      "pdfs": 11,
+      "pages": 32,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 18.2
+    },
+    {
+      "state": "MA",
+      "institutions": 3,
+      "pdfs": 11,
+      "pages": 195,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "MD",
+      "institutions": 5,
+      "pdfs": 16,
+      "pages": 308,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 93.8,
+      "wcag_contrast_fail_pdfs": 5,
+      "wcag_contrast_fail_pct_of_tagged": 33.3
+    },
+    {
+      "state": "ME",
+      "institutions": 2,
+      "pdfs": 5,
+      "pages": 8,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "MI",
+      "institutions": 5,
+      "pdfs": 15,
+      "pages": 155,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 60.0,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 22.2
+    },
+    {
+      "state": "MN",
+      "institutions": 2,
+      "pdfs": 5,
+      "pages": 6,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 60.0,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "MO",
+      "institutions": 1,
+      "pdfs": 2,
+      "pages": 18,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 100.0
+    },
+    {
+      "state": "MS",
+      "institutions": 4,
+      "pdfs": 13,
+      "pages": 122,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 69.2,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 22.2
+    },
+    {
+      "state": "MT",
+      "institutions": 3,
+      "pdfs": 7,
+      "pages": 13,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 85.7,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "NC",
+      "institutions": 1,
+      "pdfs": 2,
+      "pages": 2,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "ND",
+      "institutions": 3,
+      "pdfs": 10,
+      "pages": 54,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 70.0,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 14.3
+    },
+    {
+      "state": "NE",
+      "institutions": 3,
+      "pdfs": 4,
+      "pages": 54,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "NH",
+      "institutions": 3,
+      "pdfs": 12,
+      "pages": 77,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 83.3,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 10.0
+    },
+    {
+      "state": "NJ",
+      "institutions": 4,
+      "pdfs": 9,
+      "pages": 115,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 88.9,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "NM",
+      "institutions": 3,
+      "pdfs": 7,
+      "pages": 87,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 57.1,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "NV",
+      "institutions": 2,
+      "pdfs": 5,
+      "pages": 31,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 40.0
+    },
+    {
+      "state": "NY",
+      "institutions": 4,
+      "pdfs": 16,
+      "pages": 134,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 56.2,
+      "wcag_contrast_fail_pdfs": 4,
+      "wcag_contrast_fail_pct_of_tagged": 44.4
+    },
+    {
+      "state": "OH",
+      "institutions": 5,
+      "pdfs": 17,
+      "pages": 87,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 5,
+      "wcag_contrast_fail_pct_of_tagged": 29.4
+    },
+    {
+      "state": "OK",
+      "institutions": 1,
+      "pdfs": 4,
+      "pages": 25,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 50.0,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "OR",
+      "institutions": 3,
+      "pdfs": 8,
+      "pages": 20,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 25.0
+    },
+    {
+      "state": "PA",
+      "institutions": 5,
+      "pdfs": 9,
+      "pages": 70,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 66.7,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 33.3
+    },
+    {
+      "state": "RI",
+      "institutions": 2,
+      "pdfs": 5,
+      "pages": 55,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 40.0,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 50.0
+    },
+    {
+      "state": "SC",
+      "institutions": 2,
+      "pdfs": 5,
+      "pages": 44,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 80.0,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 25.0
+    },
+    {
+      "state": "SD",
+      "institutions": 4,
+      "pdfs": 16,
+      "pages": 105,
+      "ua1_pass_count": 1,
+      "ua1_fail_pct": 93.8,
+      "tagged_pct": 93.8,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 13.3
+    },
+    {
+      "state": "TN",
+      "institutions": 4,
+      "pdfs": 11,
+      "pages": 54,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 81.8,
+      "wcag_contrast_fail_pdfs": 3,
+      "wcag_contrast_fail_pct_of_tagged": 33.3
+    },
+    {
+      "state": "TX",
+      "institutions": 5,
+      "pdfs": 13,
+      "pages": 87,
+      "ua1_pass_count": 1,
+      "ua1_fail_pct": 92.3,
+      "tagged_pct": 76.9,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 20.0
+    },
+    {
+      "state": "UT",
+      "institutions": 3,
+      "pdfs": 12,
+      "pages": 53,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 83.3,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "VA",
+      "institutions": 5,
+      "pdfs": 17,
+      "pages": 230,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 88.2,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 6.7
+    },
+    {
+      "state": "WI",
+      "institutions": 3,
+      "pdfs": 7,
+      "pages": 147,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 0,
+      "wcag_contrast_fail_pct_of_tagged": 0.0
+    },
+    {
+      "state": "WV",
+      "institutions": 3,
+      "pdfs": 11,
+      "pages": 37,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 54.5,
+      "wcag_contrast_fail_pdfs": 1,
+      "wcag_contrast_fail_pct_of_tagged": 16.7
+    },
+    {
+      "state": "WY",
+      "institutions": 3,
+      "pdfs": 12,
+      "pages": 212,
+      "ua1_pass_count": 0,
+      "ua1_fail_pct": 100.0,
+      "tagged_pct": 100.0,
+      "wcag_contrast_fail_pdfs": 2,
+      "wcag_contrast_fail_pct_of_tagged": 16.7
+    }
+  ],
+  "top15_ua1_failures": [
+    {
+      "rule_id": "ISO_14289_1:5-1",
+      "failing_pdfs": 372,
+      "failing_pdfs_pct": 80.7,
+      "total_failed_checks": 372,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.1-3",
+      "failing_pdfs": 227,
+      "failing_pdfs_pct": 49.2,
+      "total_failed_checks": 296295,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.18.5-2",
+      "failing_pdfs": 210,
+      "failing_pdfs_pct": 45.6,
+      "total_failed_checks": 3880,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.18.1-2",
+      "failing_pdfs": 208,
+      "failing_pdfs_pct": 45.1,
+      "total_failed_checks": 3823,
+      "tier": "Tier-2 Visual / Source"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.1-10",
+      "failing_pdfs": 205,
+      "failing_pdfs_pct": 44.5,
+      "total_failed_checks": 205,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.21.4.2-2",
+      "failing_pdfs": 166,
+      "failing_pdfs_pct": 36.0,
+      "total_failed_checks": 393,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.21.4.1-1",
+      "failing_pdfs": 133,
+      "failing_pdfs_pct": 28.9,
+      "total_failed_checks": 365,
+      "tier": "Tier-2 Visual / Source"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.1-9",
+      "failing_pdfs": 125,
+      "failing_pdfs_pct": 27.1,
+      "total_failed_checks": 125,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:6.2-1",
+      "failing_pdfs": 104,
+      "failing_pdfs_pct": 22.6,
+      "total_failed_checks": 104,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.3-1",
+      "failing_pdfs": 103,
+      "failing_pdfs_pct": 22.3,
+      "total_failed_checks": 1489,
+      "tier": "Tier-2 Visual / Source"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.1-11",
+      "failing_pdfs": 97,
+      "failing_pdfs_pct": 21.0,
+      "total_failed_checks": 97,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.2-34",
+      "failing_pdfs": 86,
+      "failing_pdfs_pct": 18.7,
+      "total_failed_checks": 88616,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.1-8",
+      "failing_pdfs": 61,
+      "failing_pdfs_pct": 13.2,
+      "total_failed_checks": 61,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.18.5-1",
+      "failing_pdfs": 57,
+      "failing_pdfs_pct": 12.4,
+      "total_failed_checks": 798,
+      "tier": "Tier-1 Auto-Fix"
+    },
+    {
+      "rule_id": "ISO_14289_1:7.5-1",
+      "failing_pdfs": 49,
+      "failing_pdfs_pct": 10.6,
+      "total_failed_checks": 280,
+      "tier": "Tier-2 Visual / Source"
+    }
+  ],
+  "wcag22_exclusive_failures": [
+    {
+      "rule_id": "WCAG_2_2:1.3.1-2",
+      "failing_pdfs": 192,
+      "failing_pdfs_pct_all": 41.6,
+      "failing_pdfs_pct_tagged": 52.7,
+      "total_failed_checks": 4556
+    },
+    {
+      "rule_id": "WCAG_2_2:2.4.9-1",
+      "failing_pdfs": 114,
+      "failing_pdfs_pct_all": 24.7,
+      "failing_pdfs_pct_tagged": 31.3,
+      "total_failed_checks": 807
+    },
+    {
+      "rule_id": "WCAG_2_2:4.1.2-16",
+      "failing_pdfs": 92,
+      "failing_pdfs_pct_all": 20.0,
+      "failing_pdfs_pct_tagged": 25.3,
+      "total_failed_checks": 2569
+    },
+    {
+      "rule_id": "WCAG_2_2:1.3.1-1",
+      "failing_pdfs": 70,
+      "failing_pdfs_pct_all": 15.2,
+      "failing_pdfs_pct_tagged": 19.2,
+      "total_failed_checks": 1333
+    },
+    {
+      "rule_id": "WCAG_2_2:1.4.10-1",
+      "failing_pdfs": 70,
+      "failing_pdfs_pct_all": 15.2,
+      "failing_pdfs_pct_tagged": 19.2,
+      "total_failed_checks": 1585
+    },
+    {
+      "rule_id": "WCAG_2_2:1.4.3-1",
+      "failing_pdfs": 66,
+      "failing_pdfs_pct_all": 14.3,
+      "failing_pdfs_pct_tagged": 18.1,
+      "total_failed_checks": 2128
+    }
+  ],
+  "top10_ua2_failures": [
+    {
+      "rule_id": "ISO_14289_2:6.1-1",
+      "failing_pdfs": 458,
+      "failing_pdfs_pct": 99.6,
+      "total_failed_checks": 458
+    },
+    {
+      "rule_id": "ISO_14289_2:5-1",
+      "failing_pdfs": 371,
+      "failing_pdfs_pct": 80.7,
+      "total_failed_checks": 371
+    },
+    {
+      "rule_id": "ISO_14289_2:8.2.2-1",
+      "failing_pdfs": 226,
+      "failing_pdfs_pct": 49.1,
+      "total_failed_checks": 295016
+    },
+    {
+      "rule_id": "ISO_14289_2:8.2.5.2-2",
+      "failing_pdfs": 211,
+      "failing_pdfs_pct": 45.9,
+      "total_failed_checks": 211
+    },
+    {
+      "rule_id": "ISO_14289_2:8.11.2-1",
+      "failing_pdfs": 204,
+      "failing_pdfs_pct": 44.3,
+      "total_failed_checks": 204
+    },
+    {
+      "rule_id": "ISO_14289_2:8.4.5.5.1-1",
+      "failing_pdfs": 133,
+      "failing_pdfs_pct": 28.9,
+      "total_failed_checks": 365
+    },
+    {
+      "rule_id": "ISO_14289_2:8.8-2",
+      "failing_pdfs": 129,
+      "failing_pdfs_pct": 28.0,
+      "total_failed_checks": 2754
+    },
+    {
+      "rule_id": "ISO_14289_2:8.11.1-1",
+      "failing_pdfs": 125,
+      "failing_pdfs_pct": 27.2,
+      "total_failed_checks": 125
+    },
+    {
+      "rule_id": "ISO_14289_2:6.2-1",
+      "failing_pdfs": 103,
+      "failing_pdfs_pct": 22.4,
+      "total_failed_checks": 103
+    },
+    {
+      "rule_id": "ISO_14289_2:8.4.4-1",
+      "failing_pdfs": 98,
+      "failing_pdfs_pct": 21.3,
+      "total_failed_checks": 98
+    }
+  ]
+}

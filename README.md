@@ -67,9 +67,12 @@ a47da824e7cae954356832d6b2ff1daecc807cb3a60dc77ec4fdf443fe9127c2  Lekt_1.8.1_x64
 
 ---
 
-## Documentation & Guides
+## Documentation, Research & Guides
 
-- [2026 U.S. Higher-Ed & Government PDF Accessibility Benchmark (76 Live `.edu`/`.gov` PDFs)](https://lektpdf.com/us-public-pdf-accessibility-benchmark-2026)
+- [2026 U.S. Higher-Ed & Government PDF Accessibility Study v2.0 (461 Live PDFs · 48 Jurisdictions · PDF/UA-1, UA-2 & WCAG 2.2)](https://lektpdf.com/research/2026-us-edu-gov-pdf-accessibility-study) — [Open-Source Reproducibility Kit & Datasets](./research/2026-us-edu-gov-pdf-study/)
+- [PDF/UA, Matterhorn & WCAG 2.2 Error Code Encyclopedia (Top 25 Clauses)](https://lektpdf.com/errors/)
+- [PDF/UA & ADA Title II Remediation Guides & Tool Comparisons (Word, InDesign, LaTeX, Canva, OCR, Acrobat/CommonLook)](https://lektpdf.com/guides/)
+- [Lekt Deutsch — BFSG, BITV 2.0 & EU EAA Offline PDF/UA-Prüfer (DACH)](https://lektpdf.com/de/)
 - [PAC Alternative for Mac (Native Apple Silicon Guide)](https://lektpdf.com/pac-alternative-for-mac)
 - [How to Fix the 7 Most Common PAC & veraPDF PDF/UA Errors](https://lektpdf.com/verapdf-pac-error-fixes)
 - [ADA Title II & FERPA Offline PDF Remediation Comparison](https://lektpdf.com/ada-title-ii-offline-pdf-remediation)

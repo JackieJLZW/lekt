@@ -8,11 +8,11 @@ This directory contains the 100% open-source reproducibility kit and sanitized a
 
 Evaluated locally with official open-source **veraPDF 1.30.4** (`ISO 14289-1`, `ISO 14289-2`, and `org.verapdf:wcag-validation` pixel-rendered WCAG 2.2) plus **DocLayout-YOLO** (`DocStructBench`) on untagged PDFs:
 
-- **ISO 14289-1 (PDF/UA-1):** **98.7%** fail strict validation (`6/461 = 1.3%` pass). Across **400,642** failed checks, **97.9%** (`392,135`) fall into Tier-1 deterministic metadata/structural fixes (`5-1`, `7.1-3`, `7.1-10`, `7.18.5-2`, `7.21.4.2-2`, etc.).
+- **ISO 14289-1 (PDF/UA-1):** **98.7%** fail strict validation (`6/461 = 1.3%` pass). Of all **400,642** failed PDF/UA-1 check instances, **97.9%** (`392,135`) were classified as Tier 1 (deterministic metadata/structural rules such as `5-1`, `7.1-3`, `7.1-10`, `7.18.5-2`, `7.21.4.2-2`). *This study did not measure document-level repair rates or time saved.*
 - **ISO 14289-2 (PDF/UA-2):** **100.0%** fail (`0/460` evaluated pass).
 - **Existing Tag Trees:** **79.0%** (`364/461`) already carry a `/StructTreeRoot` tag tree—most institutional backlogs are partially tagged files with structural/metadata gaps rather than blank paper scans.
-- **Hidden WCAG 2.2 Blind Spot (Missed by Adobe Acrobat Full Check & PAC):** Among the **364 tagged PDFs** evaluated by `org.verapdf:wcag-validation`:
-  - **`WCAG_2_2:1.4.3-1` Color Contrast (< 4.5:1 / < 3:1, `SATextChunk`):** **18.1%** (`66/364` tagged PDFs; `2,128` failing text chunks; `.edu` 17.9%, `.gov` 20.6%)
+- **WCAG 2.2 Machine-Checkable Findings (`veraPDF 1.30.4` `org.verapdf:wcag-validation`):** Among the **364 tagged PDFs** evaluated:
+  - **`WCAG_2_2:1.4.3-1` Color Contrast (< 4.5:1 / < 3:1, `SATextChunk`):** `veraPDF 1.30.4` flagged text contrast issues in **66 of 364 tagged PDFs (18.1%)** (`2,128` failing text chunks; `.edu` 17.9%, `.gov` 20.6%)
   - **`WCAG_2_2:1.4.10-1` Single-Page Figure Missing `/BBox` (`SAFigure`):** **19.2%** (`70/364` tagged PDFs; `1,585` failing figures)
   - **`WCAG_2_2:1.3.1-2` Repeated Space Characters:** **52.7%** (`192/364`)
   - **`WCAG_2_2:2.4.9-1` Link Missing Alternate Description:** **31.3%** (`114/364`)

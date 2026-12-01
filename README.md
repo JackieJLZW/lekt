@@ -1,7 +1,7 @@
 # Lekt — 100% Offline PDF/UA-1, PDF/UA-2 & WCAG 2.2 Accessibility Checker & Visual Remediator
 
 [![Website](https://img.shields.io/badge/Website-lektpdf.com-059669)](https://lektpdf.com/)
-[![Latest Release](https://img.shields.io/badge/Release-v1.8.1-102a4c)](https://github.com/JackieJLZW/lekt/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Release-v1.8.2-102a4c)](https://github.com/JackieJLZW/lekt/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20Apple%20Silicon%20%7C%20Windows%20x64-1d4ed8)](https://lektpdf.com/#download)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-XP8BTZ1QSKF5HH-0078d4)](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)
 [![Offline](https://img.shields.io/badge/Processing-100%25%20Offline%20%7C%200%20Telemetry-065f46)](https://lektpdf.com/privacy)
@@ -24,33 +24,33 @@
 
 ---
 
-## Direct Signed Downloads (`v1.8.1` — Latest · Recommended)
+## Direct Signed Downloads (`v1.8.2` — Latest · Recommended)
 
-> **Direct Website vs. App Stores:** We strongly recommend downloading **Direct `v1.8.1`** from [lektpdf.com](https://lektpdf.com/#download) (Apple Developer ID Notarized for macOS and Certum OV Signed for Windows with in-app auto-updates). Because store certification queues lag behind releases, **Microsoft Store** currently serves `v1.7.1` (with `v1.8.0` in certification review) and **Mac App Store** (`v1.7.1`) is in initial Apple review—missing `v1.8.1` real-world `.edu`/`.gov` auto-fixes (`7.21.4.2` `/CIDSet` & `/CharSet`, `7.9-1` `<Note>` `/ID`, `7.10-1/2` `OCProperties`, `7.18.5-2` `<Link>` `/Contents`) as well as `v1.8.0` Batch selection, By-Clause filtering, and JSON reports.
+> **Direct Website vs. App Stores:** We strongly recommend downloading **Direct `v1.8.2`** from [lektpdf.com](https://lektpdf.com/#download) (Apple Developer ID Notarized for macOS and Certum OV Signed for Windows with in-app auto-updates). Because store certification queues lag behind releases, **Microsoft Store** currently serves `v1.8.0` (with `v1.8.2` updating in certification) and **Mac App Store** (`v1.7.1`) is in initial Apple review—missing `v1.8.2` fail-closed zero-glyph unembedded font auto-pruning (`7.21.4.1-1` / `8.4.5.5.1-1`) & anti-double-watermark Proof Sample guards as well as `v1.8.1` real-world `.edu`/`.gov` auto-fixes (`7.21.4.2` `/CIDSet` & `/CharSet`, `7.9-1` `<Note>` `/ID`, `7.10-1/2` `OCProperties`, `7.18.5-2` `<Link>` `/Contents`).
 
 | Platform | Installer | Signing & Verification | Direct Download |
 | --- | --- | --- | --- |
-| **macOS 13+ (Apple Silicon M1–M4)** | `Lekt_1.8.1_aarch64.dmg` (81.2 MB) | Pure `arm64` (0 Rosetta 2) · Apple Developer ID Signed & Notarized | [Download macOS DMG](https://lektpdf.com/download/macos) |
-| **Windows 10/11 x64 (Standard)** | `Lekt_1.8.1_x64-setup.exe` (56.2 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows EXE](https://lektpdf.com/download/windows) |
-| **Windows 10/11 x64 (Enterprise MSI)** | `Lekt_1.8.1_x64_en-US.msi` (61.1 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
+| **macOS 13+ (Apple Silicon M1–M4)** | `Lekt_1.8.2_aarch64.dmg` (81.2 MB) | Pure `arm64` (0 Rosetta 2) · Apple Developer ID Signed & Notarized | [Download macOS DMG](https://lektpdf.com/download/macos) |
+| **Windows 10/11 x64 (Standard)** | `Lekt_1.8.2_x64-setup.exe` (56.2 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows EXE](https://lektpdf.com/download/windows) |
+| **Windows 10/11 x64 (Enterprise MSI)** | `Lekt_1.8.2_x64_en-US.msi` (61.1 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
 | **Third-Party Proof Pack** | `Lekt_PAC_Acrobat_Verification_Pack.zip` | Real Before/After PDFs verified in PAC 2024, Acrobat & veraPDF | [Download Proof Pack](https://lektpdf.com/proof/Lekt_PAC_Acrobat_Verification_Pack.zip) |
-| **Microsoft Store (Windows 10/11)** | `XP8BTZ1QSKF5HH` (`v1.7.1` live · `v1.8.0` in review) | Official Microsoft Store Win32 Listing (trails Direct `v1.8.1`) | [View in Microsoft Store](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH) |
-| **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.8.1 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
+| **Microsoft Store (Windows 10/11)** | `XP8BTZ1QSKF5HH` (`v1.8.0` live · `v1.8.2` updating) | Official Microsoft Store Win32 Listing (trails Direct `v1.8.2`) | [View in Microsoft Store](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH) |
+| **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.8.2 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
 
-### Verify Download Checksums (`v1.8.1`)
+### Verify Download Checksums (`v1.8.2`)
 
 ```text
-2cfb5f4d56ba7f9f5b5d5ba3173eac20520a9dba0d69def35b8acf223cf578b4  Lekt_1.8.1_aarch64.dmg
-43e39c464546b75e360c22e33dc03089dfb5c9ae19ede9e4e5f12159befe3306  Lekt_1.8.1_aarch64.app.tar.gz
-a47da824e7cae954356832d6b2ff1daecc807cb3a60dc77ec4fdf443fe9127c2  Lekt_1.8.1_x64-setup.exe
-863ceb9853215cdd9b3d0a607d4e3a33b78b1d54ac9120969e9c93ff1418bfe2  Lekt_1.8.1_x64_en-US.msi
+869022e30348f1ca85ee3cff3884568a6f21692805461ebe2155411c243ad441  Lekt_1.8.2_aarch64.dmg
+34fbba8d05bb1c46b2beb1a7dbccd3949672cec475ac5f1eaa1df7b2f9988386  Lekt_1.8.2_aarch64.app.tar.gz
+5cb65d4624070c022b3c978bd264c896fc099458228effc559cf668d1696e3e2  Lekt_1.8.2_x64-setup.exe
+8af974140c2f227dfbba28ec03f0b1660ab0574eeb75be9943f7213bd57428a0  Lekt_1.8.2_x64_en-US.msi
 ```
 
 ---
 
 ## Feature & Tool Comparison
 
-| Capability | Lekt v1.8.1 | PAC (2024/2026) | Adobe Acrobat Pro | PDFix Pro | CommonLook PDF |
+| Capability | Lekt v1.8.2 | PAC (2024/2026) | Adobe Acrobat Pro | PDFix Pro | CommonLook PDF |
 | --- | --- | --- | --- | --- | --- |
 | **macOS Apple Silicon Native** | Yes (pure `arm64`) | No (Windows only) | Yes | Yes | No (Windows only) |
 | **Windows x64 Native** | Yes | Yes | Yes | Yes | Yes |

@@ -37,6 +37,12 @@
 | **Microsoft Store (Windows 10/11)** | `XP8BTZ1QSKF5HH` (`v1.8.0` live · `v1.8.2` updating) | Official Microsoft Store Win32 Listing (trails Direct `v1.8.2`) | [View in Microsoft Store](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH) |
 | **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.8.2 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
 
+<p>
+  <a href="https://apps.microsoft.com/detail/xp8btz1qskf5hh?mode=direct">
+    <img src="https://lektpdf.com/ms-store-badge-en-us-dark.svg" alt="Download Lekt from Microsoft Store" height="44" />
+  </a>
+</p>
+
 ### Verify Download Checksums (`v1.8.2`)
 
 ```text

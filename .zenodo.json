@@ -1,0 +1,37 @@
+{
+  "title": "2026 U.S. Higher-Ed and Government Public PDF Accessibility Study (v2.0): veraPDF 1.30.4 Audit of 461 .edu and .gov Documents",
+  "description": "<p>Open reproducibility kit, veraPDF 1.30.4 WCAG 2.2 runner, and sanitized aggregate datasets for Lekt's 2026 U.S. Higher-Ed &amp; Government Public PDF Accessibility Study (v2.0), auditing <strong>461 live public PDFs (3,852 pages)</strong> across <strong>160 U.S. institutions</strong> (143 .edu and 17 .gov) spanning <strong>48 U.S. jurisdictions</strong> (47 states plus DC).</p><p><strong>Headline Empirical Findings (veraPDF 1.30.4 &amp; DocLayout-YOLO):</strong></p><ul><li><strong>ISO 14289-1 (PDF/UA-1):</strong> 98.7% fail strict validation (6/461 pass; 400,642 failed check instances).</li><li><strong>ISO 14289-2 (PDF/UA-2):</strong> 100.0% fail strict validation (0/460 evaluated pass).</li><li><strong>Existing Tag Trees:</strong> 79.0% (364/461) already carry a /StructTreeRoot tag tree, showing institutional backlogs are predominantly partially tagged files with structural and metadata gaps.</li><li><strong>Rendered WCAG 2.2 Machine Checks (364 tagged PDFs):</strong> 18.1% (66/364) fail color contrast (WCAG_2_2:1.4.3-1), 19.2% (70/364) have single-page figures missing /BBox (1.4.10-1), 31.3% (114/364) have links missing alternate descriptions (2.4.9-1), and 52.7% (192/364) contain repeated space characters (1.3.1-2).</li><li><strong>Untagged PDFs (n = 97, DocLayout-YOLO):</strong> 54.6% contain tables, 64.9% contain running headers/footers, and 43.3% contain figures/charts.</li></ul><p>Interactive report and full methodology: <a href=\"https://lektpdf.com/research/2026-us-edu-gov-pdf-accessibility-study\">https://lektpdf.com/research/2026-us-edu-gov-pdf-accessibility-study</a></p>",
+  "creators": [
+    {
+      "name": "Ding, Jackie",
+      "affiliation": "Hangzhou Jianlan Zhiwei Technology Co., Ltd. (Lekt)"
+    }
+  ],
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "PDF/UA",
+    "ISO 14289-1",
+    "ISO 14289-2",
+    "WCAG 2.2",
+    "ADA Title II",
+    "veraPDF",
+    "PDF accessibility",
+    "digital accessibility",
+    "higher education",
+    "public sector documents"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://lektpdf.com/research/2026-us-edu-gov-pdf-accessibility-study",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://lektpdf.com/",
+      "relation": "isDocumentedBy",
+      "resource_type": "software"
+    }
+  ]
+}

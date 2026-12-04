@@ -13,6 +13,6 @@ This reference summarizes the 7 most frequent validation failures reported by **
 | Untagged / image-only scanned PDF (`Marked=false`) | Clause 7.1 | Offline OS OCR | Apple Vision / Windows WinRT OCR with 2-column reading-order detection and 0px visual diff |
 
 Full illustrated guides:
-- [How to Fix the 7 Most Common PAC & veraPDF PDF/UA Errors](https://lekt.jianlanzhiwei.com/verapdf-pac-error-fixes)
-- [PAC Alternative for Mac (Native Apple Silicon)](https://lekt.jianlanzhiwei.com/pac-alternative-for-mac)
-- [ADA Title II & FERPA Offline PDF Remediation Comparison](https://lekt.jianlanzhiwei.com/ada-title-ii-offline-pdf-remediation)
+- [How to Fix the 7 Most Common PAC & veraPDF PDF/UA Errors](https://lektpdf.com/verapdf-pac-error-fixes)
+- [PAC Alternative for Mac (Native Apple Silicon)](https://lektpdf.com/pac-alternative-for-mac)
+- [ADA Title II & FERPA Offline PDF Remediation Comparison](https://lektpdf.com/ada-title-ii-offline-pdf-remediation)

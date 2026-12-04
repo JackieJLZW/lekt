@@ -1,6 +1,9 @@
 # 2026 U.S. Higher-Ed & Government Public PDF Accessibility Study (v2.0)
 
-**Interactive Report & Open Datasets:** https://lektpdf.com/research/2026-us-edu-gov-pdf-accessibility-study
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771827.svg)](https://doi.org/10.5281/zenodo.24771827)
+
+**Interactive Report & Open Datasets:** https://lektpdf.com/research/2026-us-edu-gov-pdf-accessibility-study  
+**Permanent Archival DOI (CERN Zenodo / OpenAIRE):** https://doi.org/10.5281/zenodo.24771827
 
 This directory contains the 100% open-source reproducibility kit and sanitized aggregate datasets for Lekt's **2026 U.S. Higher-Ed & Government Public PDF Accessibility Study (v2.0)**—auditing **461 live public PDFs** (**3,852 pages**) across **160 U.S. institutions** (`143 .edu` + `17 .gov`) spanning **48 U.S. jurisdictions** (47 states + DC).
 

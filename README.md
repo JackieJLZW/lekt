@@ -1,7 +1,7 @@
 # Lekt — 100% Offline PDF/UA-1, PDF/UA-2 & WCAG 2.2 Accessibility Checker & Visual Remediator
 
 [![Website](https://img.shields.io/badge/Website-lektpdf.com-059669)](https://lektpdf.com/)
-[![Latest Release](https://img.shields.io/badge/Release-v1.9.0-102a4c)](https://github.com/JackieJLZW/lekt/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Release-v1.9.1-102a4c)](https://github.com/JackieJLZW/lekt/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20Apple%20Silicon%20%7C%20Windows%20x64-1d4ed8)](https://lektpdf.com/#download)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-v1.8.2%20Live-0078d4)](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771827.svg)](https://doi.org/10.5281/zenodo.24771827)
@@ -20,24 +20,24 @@
 - **Native Vector Auto-Tag (Zero OCR Typos):** Untagged digital Word, PowerPoint, LaTeX, or InDesign PDF? Lekt wraps existing vector glyphs, lists (`<L>`/`<LI>`), headings (`<H1>`–`<H3>`), `<Link>`, and `<Form>` widgets directly in-stream (automatically silencing running headers/footers as `/Artifact`) with zero raster OCR typos and 0px visual diff.
 - **100% Offline & Air-Gapped Safe:** Zero PDF files, extracted text, images, or usage telemetry ever leave your device. Built for **FERPA**, **HIPAA**, **ADA Title II**, **EU EAA**, legal, and municipal workflows.
 - **0px Visual Diff + Damaged XRef Recovery:** Every remediation enforces a 150 DPI 0-pixel visual diff gate, and files with broken Acrobat hybrid XRef tables or trailing bytes after `%%EOF` open cleanly in Parser Recovery Mode for 1-click XRef normalization.
-- **Hybrid & Selective Offline OS OCR (2-Column):** Auto-tag scanned/image-only pages using Apple Vision (macOS) or Windows WinRT OCR with automatic 2-column academic layout detection—preserving vector tables and forms on digital pages.
+- **Hybrid & Selective Offline OS OCR (2-Column & BCP-47 / CJK Hardened in `v1.9.1`):** Auto-tag scanned/image-only pages using Apple Vision (macOS `zh-Hans`/`zh-Hant`) or Windows WinRT OCR with automatic 2-column academic layout detection, bare `zh` / underscore (`zh_CN`, `en_US`) / legacy (`zh-CHS`, `zh-CHT`) `/Lang` resolution, and clean Windows CJK spacing compaction—preserving vector tables and forms on digital pages.
 - **Reader-Targeted Screen-Reader Exports & Multi-Level Table Headers (`v1.9.0`):** Export clean or Proof PDFs tuned for **Standard**, **Mac Preview / VoiceOver** (`_VoiceOver`), or **Windows Edge / NVDA** (`_NVDA_Edge`) with logical RTL speech fidelity, optional marked-line paragraph splitting, and guided multi-level table header linking — all verified at `0px` visual diff.
 - **Visual Remediation & WCAG 2.2 AA Accessible UI:** Deep nested reading order (`Part › Sect › Div`) with drag-and-drop or keyboard (`Alt+↑/↓`) reorder, multi-select batch semantic re-tagging (`P` ↔ `H1`–`H6`), lossless `<L>` list & cross-page `<P>` merge, `<Div>` container unwrap, named unlimited Undo/Redo, 1-click `7.1-3` Untagged → `/Artifact`, Table `<TH>`/`<TD>` + `Scope` + `RowSpan`/`ColSpan` + `/Headers` ID grid inspector, Unwrap layout tables, Form `<Form>`/`/TU` editor, Batch Figure Alt-Text drawer, and 500-PDF Folder Batch Auditor (row selection, By-Clause filtering, Keep-Original-Name separate-folder exports, and CSV/JSON/HTML compliance reports).
 
 ---
 
-## Direct Signed Downloads (`v1.9.0` — Latest · Recommended)
+## Direct Signed Downloads (`v1.9.1` — Latest · Recommended)
 
-> **Direct Website vs. App Stores:** We strongly recommend downloading **Direct `v1.9.0`** from [lektpdf.com](https://lektpdf.com/#download) (Apple Developer ID Notarized for macOS and Certum OV Signed for Windows with built-in auto-updates). **Microsoft Store** ([XP8BTZ1QSKF5HH](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)) currently serves `v1.8.2` (with `v1.9.0` pending Store update) and **Mac App Store** (`6839490671`, `v1.7.1`) is in initial Apple review—download Direct `v1.9.0` below for immediate access to reader-targeted VoiceOver/NVDA exports, guided multi-level table headers, improved Windows WinRT English OCR line fidelity, and isolated Windows WCAG 2.2 handle release (plus every `v1.8.1`–`v1.8.2` auto-fix).
+> **Direct Website vs. App Stores:** We strongly recommend downloading **Direct `v1.9.1`** from [lektpdf.com](https://lektpdf.com/#download) (Apple Developer ID Notarized for macOS and Certum OV Signed for Windows with built-in auto-updates). **Microsoft Store** ([XP8BTZ1QSKF5HH](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)) currently serves `v1.8.2` (with `v1.9.1` pending Store update) and **Mac App Store** (`6839490671`, `v1.7.1`) is in initial Apple review—download Direct `v1.9.1` below for immediate access to `v1.9.1` Windows/macOS BCP-47 & CJK OCR fixes, `v1.9.0` reader-targeted VoiceOver/NVDA exports, guided multi-level table headers, and isolated Windows WCAG 2.2 handle release (plus every `v1.8.1`–`v1.8.2` auto-fix).
 
 | Platform | Installer | Signing & Verification | Direct Download |
 | --- | --- | --- | --- |
-| **macOS 13+ (Apple Silicon M1–M4)** | `Lekt_1.9.0_aarch64.dmg` (81.0 MB) | Pure `arm64` (0 Rosetta 2) · Apple Developer ID Signed & Notarized | [Download macOS DMG](https://lektpdf.com/download/macos) |
-| **Windows 10/11 x64 (Standard)** | `Lekt_1.9.0_x64-setup.exe` (56.3 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows EXE](https://lektpdf.com/download/windows) |
-| **Windows 10/11 x64 (Enterprise MSI)** | `Lekt_1.9.0_x64_en-US.msi` (61.2 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
+| **macOS 13+ (Apple Silicon M1–M4)** | `Lekt_1.9.1_aarch64.dmg` (81.0 MB) | Pure `arm64` (0 Rosetta 2) · Apple Developer ID Signed & Notarized | [Download macOS DMG](https://lektpdf.com/download/macos) |
+| **Windows 10/11 x64 (Standard)** | `Lekt_1.9.1_x64-setup.exe` (56.3 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows EXE](https://lektpdf.com/download/windows) |
+| **Windows 10/11 x64 (Enterprise MSI)** | `Lekt_1.9.1_x64_en-US.msi` (61.2 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
 | **Third-Party Proof Pack** | `Lekt_PAC_Acrobat_Verification_Pack.zip` | Real Before/After PDFs verified in PAC 2024, Acrobat & veraPDF | [Download Proof Pack](https://lektpdf.com/proof/Lekt_PAC_Acrobat_Verification_Pack.zip) |
-| **Microsoft Store (Windows 10/11)** | `XP8BTZ1QSKF5HH` (**`v1.8.2` live** · `v1.9.0` pending) | Official Microsoft Store Win32 MSI | [View in Microsoft Store](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH) |
-| **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.9.0 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
+| **Microsoft Store (Windows 10/11)** | `XP8BTZ1QSKF5HH` (**`v1.8.2` live** · `v1.9.1` pending) | Official Microsoft Store Win32 MSI | [View in Microsoft Store](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH) |
+| **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.9.1 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
 
 <p>
   <a href="https://apps.microsoft.com/detail/xp8btz1qskf5hh?mode=direct">
@@ -45,20 +45,20 @@
   </a>
 </p>
 
-### Verify Download Checksums (`v1.9.0`)
+### Verify Download Checksums (`v1.9.1`)
 
 ```text
-ad01ac7e7094ed7954ca0db57fc35018b2a17a9439ed288d229f7a357c302a65  Lekt_1.9.0_aarch64.dmg
-635e93823fb4196d9f460eefc18099dbfe5adccaeb316ab26b0ccdc28d4bbedd  Lekt_1.9.0_aarch64.app.tar.gz
-79d570c83d2069b4d3237a38074eb24766c2de4e5e161d38ade81ad853359d69  Lekt_1.9.0_x64-setup.exe
-d984ebbbc3659b73966630686ed4b25a96a5dd62b57166025e414c4660bd4653  Lekt_1.9.0_x64_en-US.msi
+a9bb9fdaad10ad711438a05d5da872131f73eee8ac7dfcef7527ccc56e804f99  Lekt_1.9.1_aarch64.dmg
+7d9df9e9c351a0d1ca8cefa23d5ab28c81e8b4b20725398415843623fb673646  Lekt_1.9.1_aarch64.app.tar.gz
+7893fda255a8913e0188eada495ee16ef7fceb9ce23d47c0ca920d76e7d18395  Lekt_1.9.1_x64-setup.exe
+514323f51e46b29485c9ae7e382e50490ebee9a98f07ab6fcbedfc3a8c3e5daa  Lekt_1.9.1_x64_en-US.msi
 ```
 
 ---
 
 ## Feature & Tool Comparison
 
-| Capability | Lekt v1.9.0 | PAC (2024/2026) | Adobe Acrobat Pro | PDFix Pro | CommonLook PDF |
+| Capability | Lekt v1.9.1 | PAC (2024/2026) | Adobe Acrobat Pro | PDFix Pro | CommonLook PDF |
 | --- | --- | --- | --- | --- | --- |
 | **macOS Apple Silicon Native** | Yes (pure `arm64`) | No (Windows only) | Yes | Yes | No (Windows only) |
 | **Windows x64 Native** | Yes | Yes | Yes | Yes | Yes |

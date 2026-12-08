@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/Website-lektpdf.com-059669)](https://lektpdf.com/)
 [![Latest Release](https://img.shields.io/badge/Release-v1.9.4-102a4c)](https://github.com/JackieJLZW/lekt/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20Apple%20Silicon%20%7C%20Windows%20x64-1d4ed8)](https://lektpdf.com/#download)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-v1.8.2%20Live-0078d4)](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-v1.9.4%20Live-0078d4)](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771827.svg)](https://doi.org/10.5281/zenodo.24771827)
 [![Offline](https://img.shields.io/badge/Processing-100%25%20Offline%20%7C%200%20Telemetry-065f46)](https://lektpdf.com/privacy)
 
@@ -30,15 +30,15 @@
 
 ## Direct Signed Downloads (`v1.9.4` — Latest · Recommended)
 
-> **Direct Website vs. App Stores:** We strongly recommend downloading **Direct `v1.9.4`** from [lektpdf.com](https://lektpdf.com/#download) (Apple Developer ID Notarized for macOS and Certum OV Signed for Windows with built-in auto-updates). **Microsoft Store** ([XP8BTZ1QSKF5HH](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)) currently serves `v1.8.2` (with `v1.9.4` in Microsoft Store review) and **Mac App Store** (`6839490671`, `v1.7.1`) is in initial Apple review—download Direct `v1.9.4` below for immediate access to `v1.9.4` exact duplicate figure grouping, fast live-progress preflight & split-pane UX polish, `v1.9.3` zero-contradiction review badges, `v1.9.2` 4,987-PDF PDF/UA-1/2 fuzz fixes, `v1.9.1` Windows/macOS BCP-47 & CJK OCR fixes, and `v1.9.0` reader-targeted VoiceOver/NVDA exports.
+> **Direct Website vs. App Stores:** Both **Direct Website `v1.9.4`** from [lektpdf.com](https://lektpdf.com/#download) (Apple Developer ID Notarized for macOS and Certum OV Signed for Windows with built-in auto-updates) and **Microsoft Store** ([XP8BTZ1QSKF5HH](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)) are live at **`v1.9.4`** with the exact same certified engine. **Mac App Store** (`6839490671`, `v1.7.1`) is awaiting initial Apple review—macOS users should download Direct `v1.9.4` below.
 
-| Platform | Installer | Signing & Verification | Direct Download |
+| Platform | Installer | Signing & VirusTotal Verification | Direct Download |
 | --- | --- | --- | --- |
-| **macOS 13+ (Apple Silicon M1–M4)** | `Lekt_1.9.4_aarch64.dmg` (81.1 MB) | Pure `arm64` (0 Rosetta 2) · Apple Developer ID Signed & Notarized | [Download macOS DMG](https://lektpdf.com/download/macos) |
-| **Windows 10/11 x64 (Standard)** | `Lekt_1.9.4_x64-setup.exe` (56.4 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows EXE](https://lektpdf.com/download/windows) |
-| **Windows 10/11 x64 (Enterprise MSI)** | `Lekt_1.9.4_x64_en-US.msi` (61.3 MB) | Certum OV Authenticode Signed + RFC 3161 Timestamp | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
+| **macOS 13+ (Apple Silicon M1–M4)** | `Lekt_1.9.4_aarch64.dmg` (81.1 MB) | Pure `arm64` · Apple Developer ID Notarized · [VirusTotal: 0/55 Clean](https://www.virustotal.com/gui/file/c0a2c9bd0da8c612e6ede85336f88ce20ae789be6f840ce68e1e69a89f3cc8cf) | [Download macOS DMG](https://lektpdf.com/download/macos) |
+| **Windows 10/11 x64 (Standard)** | `Lekt_1.9.4_x64-setup.exe` (56.4 MB) | Certum OV Authenticode + RFC 3161 · [VirusTotal: 0/57 Clean](https://www.virustotal.com/gui/file/5e3cb734ee06b3356713568e17fad1063cf98de58da6764aea70636241edabc4) | [Download Windows EXE](https://lektpdf.com/download/windows) |
+| **Windows 10/11 x64 (Enterprise MSI)** | `Lekt_1.9.4_x64_en-US.msi` (61.3 MB) | Certum OV Authenticode + RFC 3161 · [VirusTotal: 0/52 Clean](https://www.virustotal.com/gui/file/658656c735b41b2282ab3ba2ebc79e7256a45bc04b4c176dad4800bbe8e694fd) | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
 | **Third-Party Proof Pack** | `Lekt_PAC_Acrobat_Verification_Pack.zip` | Real Before/After PDFs verified in PAC 2024, Acrobat & veraPDF | [Download Proof Pack](https://lektpdf.com/proof/Lekt_PAC_Acrobat_Verification_Pack.zip) |
-| **Microsoft Store (Windows 10/11)** | `XP8BTZ1QSKF5HH` (**`v1.8.2` live** · `v1.9.4` in review) | Official Microsoft Store Win32 MSI | [View in Microsoft Store](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH) |
+| **Microsoft Store (Windows 10/11)** | `XP8BTZ1QSKF5HH` (**`v1.9.4` live**) | Official Microsoft Store Certified Win32 MSI | [View in Microsoft Store](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH) |
 | **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.9.4 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
 
 <p>
@@ -77,6 +77,20 @@ e9ebae1eb684ab16f21ef5647d28664117f0255a4477d77e6d2f95729619235a  Lekt_1.9.4_aar
 
 ---
 
+## Institutional Procurement & Trust Pack (PDF/UA-1 & WCAG 2.2 Verified)
+
+- **[VPAT 2.5 Accessibility Conformance Report (ACR PDF)](./docs/Lekt_v1.9.4_VPAT_2.5_ACR.pdf)** ([Direct web copy](https://lektpdf.com/docs/Lekt_v1.9.4_VPAT_2.5_ACR.pdf)) — WCAG 2.2 + Revised Section 508 self-evaluation, validated with Lekt v1.9.4 (`veraPDF 1.30.4`) to **0 PDF/UA-1 and 0 WCAG 2.2 machine errors**.
+- **[100% Offline Security Architecture & HECVAT Waiver Statement (PDF)](./docs/Lekt_v1.9.4_Offline_Security_HECVAT_Waiver.pdf)** ([Direct web copy](https://lektpdf.com/docs/Lekt_v1.9.4_Offline_Security_HECVAT_Waiver.pdf)) — 2-page IT security brief, network-boundary matrix, code-signing/VirusTotal verification, and Dodo Payments Merchant-of-Record procurement summary.
+
+## Video Walkthroughs (YouTube 1080p + Human-Reviewed Captions)
+
+- [30-Second Lekt Workflow Overview (Offline veraPDF Audit, 0px Fix, Table Inspector & Screen Reader Preview)](https://youtu.be/zKNSuMDv4HI)
+- [Running PDF/UA & PAC Checks Natively on macOS Apple Silicon (Zero Windows VM)](https://youtu.be/9HOUe9w_dgw)
+- [Fixing PAC "Path object not tagged" (ISO 14289-1 Clause 7.1-3) at 0px Visual Diff](https://youtu.be/6DJ2-6c6zlQ)
+- [Fixing PAC "Font not embedded" (ISO 14289-1 Clause 7.21.4.1-1) Dead Standard-14 Stubs](https://youtu.be/jvA7kIoDxbE)
+
+---
+
 ## Documentation, Research & Guides
 
 - [2026 U.S. Higher-Ed & Government PDF Accessibility Study v2.0 (461 Live PDFs · 48 Jurisdictions · PDF/UA-1, UA-2 & WCAG 2.2)](https://lektpdf.com/research/2026-us-edu-gov-pdf-accessibility-study) — [Open-Source Reproducibility Kit & Datasets](./research/2026-us-edu-gov-pdf-study/) · [Zenodo DOI `10.5281/zenodo.24771827`](https://doi.org/10.5281/zenodo.24771827)
@@ -95,6 +109,6 @@ e9ebae1eb684ab16f21ef5647d28664117f0255a4477d77e6d2f95729619235a  Lekt_1.9.4_aar
 
 ## Support & Contact
 
-- **Bug reports & PDF/UA rule feedback:** Open an issue in [GitHub Issues](https://github.com/JackieJLZW/lekt/issues)
-- **Email & Institutional / Purchase Order Quotes:** `support@lektpdf.com`
+- **Direct Developer Support (Bug reports, install issues & edge-case PDFs):** Email `support@lektpdf.com` (attach a redacted 1–2 page sample and the failing PAC/veraPDF clause if helpful) for same-day developer triage & fast signed updates, or open an issue in [GitHub Issues](https://github.com/JackieJLZW/lekt/issues).
+- **Institutional / Purchase Order Quotes & Volume Seats:** `support@lektpdf.com`
 - **Website & Self-Service Seat Portal:** [https://lektpdf.com/](https://lektpdf.com/)

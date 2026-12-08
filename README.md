@@ -40,6 +40,7 @@
 | **Third-Party Proof Pack** | `Lekt_PAC_Acrobat_Verification_Pack.zip` | Real Before/After PDFs verified in PAC 2024, Acrobat & veraPDF | [Download Proof Pack](https://lektpdf.com/proof/Lekt_PAC_Acrobat_Verification_Pack.zip) |
 | **Microsoft Store (Windows 10/11)** | `XP8BTZ1QSKF5HH` (**`v1.9.4` live**) | Official Microsoft Store Certified Win32 MSI | [View in Microsoft Store](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH) |
 | **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.9.4 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
+| **Homebrew Cask (macOS)** | `jackiejlzw/lekt/lekt` | Official tap (`brew install --cask jackiejlzw/lekt/lekt`) | [View Homebrew Tap](https://github.com/JackieJLZW/homebrew-lekt) |
 
 <p>
   <a href="https://apps.microsoft.com/detail/xp8btz1qskf5hh?mode=direct">

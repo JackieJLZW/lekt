@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/Website-lektpdf.com-059669)](https://lektpdf.com/)
 [![Latest Release](https://img.shields.io/badge/Release-v1.9.5-102a4c)](https://github.com/JackieJLZW/lekt/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20Apple%20Silicon%20%7C%20Windows%20x64-1d4ed8)](https://lektpdf.com/#download)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-v1.9.4%20Live%20%7C%20v1.9.5%20Submitted-0078d4)](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-v1.9.5%20Live-0078d4)](https://lektpdf.com/download/windows-store)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771827.svg)](https://doi.org/10.5281/zenodo.24771827)
 [![Offline](https://img.shields.io/badge/Processing-100%25%20Offline%20%7C%200%20Telemetry-065f46)](https://lektpdf.com/privacy)
 
@@ -29,22 +29,22 @@
 
 ---
 
-## Direct Signed Downloads (`v1.9.5` — Latest · Recommended)
+## Official Downloads (`v1.9.5` — Live on Microsoft Store & Direct)
 
-> **Direct Website vs. App Stores:** **Direct Website `v1.9.5`** from [lektpdf.com](https://lektpdf.com/#download) (Apple Developer ID Notarized for macOS and Certum OV Signed for Windows with built-in auto-updates) ships first with dual-platform VoiceOver & Edge + NVDA verified export fixes. **Microsoft Store** ([XP8BTZ1QSKF5HH](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH)) currently serves certified **`v1.9.4`** with **`v1.9.5`** submitted for Store review. **Mac App Store** (`6839490671`, `v1.7.1`) is awaiting initial Apple review—macOS users should download Direct `v1.9.5` below.
+> **Recommended Install Channels:** **Windows 10/11 users** should install **`v1.9.5` from the Microsoft Store** ([XP8BTZ1QSKF5HH](https://lektpdf.com/download/windows-store)) by default for **zero SmartScreen warnings** and IT-friendly certified Win32 MSI deployment (Certum OV signed direct `.exe` and `.msi` installers remain available below for air-gapped or non-Store machines). **macOS Apple Silicon users** should download Apple Developer ID Notarized **Direct `v1.9.5`** below (Mac App Store `6839490671`, `v1.7.1`, is still awaiting initial Apple review).
 
-| Platform | Installer | Signing & Integrity Verification | Direct Download |
+| Platform | Installer / Channel | Signing & Integrity Verification | Download |
 | --- | --- | --- | --- |
-| **macOS 13+ (Apple Silicon M1–M4)** | `Lekt_1.9.5_aarch64.dmg` (81.1 MB) | Pure `arm64` · Apple Developer ID Notarized + Stapled | [Download macOS DMG](https://lektpdf.com/download/macos) |
-| **Windows 10/11 x64 (Standard)** | `Lekt_1.9.5_x64-setup.exe` (56.6 MB) | Certum OV Authenticode + RFC 3161 · SmartScreen WDSI Submitted | [Download Windows EXE](https://lektpdf.com/download/windows) |
-| **Windows 10/11 x64 (Enterprise MSI)** | `Lekt_1.9.5_x64_en-US.msi` (61.5 MB) | Certum OV Authenticode + RFC 3161 · SmartScreen WDSI Submitted | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
+| **Windows 10/11 (Recommended)** | **Microsoft Store** `XP8BTZ1QSKF5HH` (`v1.9.5` Live) | Official Microsoft Store Certified Win32 MSI · Zero SmartScreen | [Get from Microsoft Store](https://lektpdf.com/download/windows-store) |
+| **macOS 13+ (Apple Silicon M1–M4 · Recommended)** | `Lekt_1.9.5_aarch64.dmg` (81.1 MB) | Pure `arm64` · Apple Developer ID Notarized + Stapled | [Download macOS DMG](https://lektpdf.com/download/macos) |
+| **Windows 10/11 x64 (Direct EXE Backup)** | `Lekt_1.9.5_x64-setup.exe` (56.6 MB) | Certum OV Authenticode + RFC 3161 · For non-Store PCs | [Download Windows EXE](https://lektpdf.com/download/windows) |
+| **Windows 10/11 x64 (Direct Enterprise MSI)** | `Lekt_1.9.5_x64_en-US.msi` (61.5 MB) | Certum OV Authenticode + RFC 3161 · For air-gapped / GPO | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
 | **Third-Party Proof Pack** | `Lekt_PAC_Acrobat_Verification_Pack.zip` | Real Before/After PDFs verified in PAC 2024, Acrobat & veraPDF | [Download Proof Pack](https://lektpdf.com/proof/Lekt_PAC_Acrobat_Verification_Pack.zip) |
-| **Microsoft Store (Windows 10/11)** | `XP8BTZ1QSKF5HH` (**`v1.9.4` live · `v1.9.5` submitted**) | Official Microsoft Store Certified Win32 MSI | [View in Microsoft Store](https://apps.microsoft.com/store/detail/XP8BTZ1QSKF5HH) |
 | **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.9.5 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
 | **Homebrew Cask (macOS)** | `jackiejlzw/lekt/lekt` (`v1.9.5`) | Official tap (`brew install --cask jackiejlzw/lekt/lekt`) | [View Homebrew Tap](https://github.com/JackieJLZW/homebrew-lekt) |
 
 <p>
-  <a href="https://apps.microsoft.com/detail/xp8btz1qskf5hh?mode=direct">
+  <a href="https://lektpdf.com/download/windows-store">
     <img src="https://lektpdf.com/ms-store-badge-en-us-dark.svg" alt="Download Lekt from Microsoft Store" height="44" />
   </a>
 </p>

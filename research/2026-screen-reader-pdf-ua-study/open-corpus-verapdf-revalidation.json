@@ -1,0 +1,326 @@
+[
+  {
+    "file": "01-multilevel-table-baseline.pdf",
+    "source": "app/qa/reports/2026-12-06-screen-readers/multilevel-linked.pdf",
+    "bytes": 16443,
+    "sha256": "688d6902ac94b3b6060ac73a146caf8bb1ffe6f10d27c89f152e0bdf327db454",
+    "pages": 1,
+    "pdfVersion": "1.6",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 403,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 410,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "02-multilevel-table-cross-reader-fixed.pdf",
+    "source": "output/qa/reader-batch-2026-12-10/pdfs/multi-table-default-fixed.pdf",
+    "bytes": 84242,
+    "sha256": "c507d660fa8a119509a17b5a8662373ae45fe3c923970859d7491d8f8cb7ded0",
+    "pages": 1,
+    "pdfVersion": "1.6",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 772,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 779,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "03-multilevel-table-windows-edge-targeted.pdf",
+    "source": "app/qa/reports/2026-12-06-screen-readers/remediated/multilevel-windows-edge.pdf",
+    "bytes": 16452,
+    "sha256": "3425dbe35b23b223a918e315f3b702f71c15ad97491e4c267d9f81fae878560d",
+    "pages": 1,
+    "pdfVersion": "1.6",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 403,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 410,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "04-bidi-positioned-baseline.pdf",
+    "source": "app/qa/reports/2026-12-06-screen-readers/reading-lines-bidi.pdf",
+    "bytes": 77178,
+    "sha256": "92e80c8bc6cc2be6222f943ac2abee073de8125a6393ec3603fce88dd87ef3f4",
+    "pages": 1,
+    "pdfVersion": "1.7",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 714,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 734,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "05-bidi-positioned-mac-fixed.pdf",
+    "source": "app/qa/reports/2026-12-06-screen-readers/remediated/positioned-mac-preview-proof.pdf",
+    "bytes": 83946,
+    "sha256": "2e3d733ad5f0c98981498af1052ac12e7b65c3aec6a774a2f5fc1c8552d4f5e7",
+    "pages": 1,
+    "pdfVersion": "1.7",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 723,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 728,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "06-bidi-positioned-win-edge-fixed.pdf",
+    "source": "app/qa/reports/2026-12-06-screen-readers/remediated/positioned-windows-edge-proof.pdf",
+    "bytes": 77218,
+    "sha256": "cfda8a3a671503f233b4fff5186a1ed3ab08adb2ee8467300ee6c1a7ba2a4a28",
+    "pages": 1,
+    "pdfVersion": "1.7",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 728,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 749,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "07-bidi-chromium-reversedchars-baseline.pdf",
+    "source": "app/qa/reports/2026-12-06-screen-readers/chromium-lines-bidi-proof.pdf",
+    "bytes": 80745,
+    "sha256": "46d591c477cdb05340923c9a1b6b20996542c2f11da48d3a7c6bb6cac5416f5d",
+    "pages": 1,
+    "pdfVersion": "1.6",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 876,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 880,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "08-bidi-chromium-mac-fixed.pdf",
+    "source": "app/qa/reports/2026-12-06-screen-readers/remediated/chromium-mac-preview-proof.pdf",
+    "bytes": 80751,
+    "sha256": "9f360017dd0facd70ec4be766ff9b962669d501c076825ee8fbc104cd1df3ef3",
+    "pages": 1,
+    "pdfVersion": "1.6",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 876,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 881,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "09-bidi-chromium-win-edge-fixed.pdf",
+    "source": "app/qa/reports/2026-12-06-screen-readers/remediated/chromium-windows-edge-proof.pdf",
+    "bytes": 80828,
+    "sha256": "a5e4c88d0e6e4e94dd27110080bdf3bda320261e51b521d7ca5993f5c8b78f80",
+    "pages": 1,
+    "pdfVersion": "1.6",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 871,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 892,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "10-control-numbered-headings.pdf",
+    "source": "output/qa/reader-batch-2026-12-10/pdfs/numbered-headings.pdf",
+    "bytes": 80195,
+    "sha256": "bcff9924263261bbb34aa74ec66cd97419a1c99b30fdffd476e970fd86323136",
+    "pages": 1,
+    "pdfVersion": "1.6",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 696,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 699,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "11-control-nested-list.pdf",
+    "source": "output/qa/reader-batch-2026-12-10/pdfs/nested-list.pdf",
+    "bytes": 78354,
+    "sha256": "393ee7e14f6cfe809a2cae0889ce9b41d8820debaf61cae377fb632214a7aa45",
+    "pages": 1,
+    "pdfVersion": "1.6",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 1037,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 1066,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  },
+  {
+    "file": "12-control-simple-scope-table.pdf",
+    "source": "output/qa/reader-batch-2026-12-10/pdfs/scope-table.pdf",
+    "bytes": 92674,
+    "sha256": "1f13c172bdd433c1feb98196f1f97c2aad9d264af4b84e58547ba486ae083db9",
+    "pages": 1,
+    "pdfVersion": "1.6",
+    "language": "en-US",
+    "ua1": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 106,
+      "passedChecks": 1145,
+      "profileName": "PDF/UA-1 validation profile",
+      "failingClauses": []
+    },
+    "wcag22": {
+      "compliant": true,
+      "failedRules": 0,
+      "failedChecks": 0,
+      "passedRules": 107,
+      "passedChecks": 1163,
+      "profileName": "WCAG 2.2 machine validation profile",
+      "failingClauses": []
+    }
+  }
+]

@@ -1,0 +1,1055 @@
+{
+  "capture_environment": {
+    "macos": {
+      "os": "macOS 27.2.1 (26B131), Apple Silicon",
+      "reader": "Apple Preview 11.0 (1147.1.10)",
+      "assistive_technology": "Apple VoiceOver 10 (993)",
+      "capture_method": "Official VoiceOver AppleScript scripting dictionary (`content of last phrase` + cursor location). No acoustic recording or pronunciation scoring."
+    },
+    "windows": {
+      "os": "Windows 11 Enterprise 10.0.28000 (64-bit native AMD64)",
+      "readers": [
+        "Microsoft Edge 158.0.4370.61 (native PDF viewer)",
+        "Google Chrome 158.0.8127.108"
+      ],
+      "assistive_technology": "NVDA 2026.3.2 (signed NV Access portable build, eSpeak NG)",
+      "capture_method": "Actual NVDA `pre_speechQueued` speech-synthesis queue after native browse-mode gestures (`T`, `H`, `L`, `Ctrl+Alt+Arrows`, `NVDA+Ctrl+Alt+Arrows`, `K`). No acoustic recording."
+    },
+    "validator": "Official open-source veraPDF 1.30.4 (ISO 14289-1:2014 PDF/UA-1 106 rules + WCAG 2.2 Machine-Checkable profile)"
+  },
+  "verbatim_excerpts": {
+    "mac_voiceover_multilevel_baseline_pass": [
+      {
+        "command": "down",
+        "voiceOverCursor": "Sentinel-North-17 单元格",
+        "lastPhrases": [
+          "Sentinel-North-17"
+        ]
+      },
+      {
+        "command": "down",
+        "voiceOverCursor": "Sentinel-North-17 单元格",
+        "lastPhrases": [
+          "Sentinel-North-17 第1列，第3行"
+        ]
+      },
+      {
+        "command": "right",
+        "voiceOverCursor": "98000 单元格",
+        "lastPhrases": [
+          "Q1 Group, Revenue 98000"
+        ]
+      },
+      {
+        "command": "cmd:read row header description",
+        "voiceOverCursor": "98000 单元格",
+        "lastPhrases": [
+          "Sentinel-North-17"
+        ]
+      },
+      {
+        "command": "cmd:read header description",
+        "voiceOverCursor": "98000 单元格",
+        "lastPhrases": [
+          "Q1 Group, Revenue"
+        ]
+      },
+      {
+        "command": "left",
+        "voiceOverCursor": "420 单元格",
+        "lastPhrases": [
+          "Q1 Group, Units 420"
+        ]
+      },
+      {
+        "command": "cmd:read row header description",
+        "voiceOverCursor": "420 单元格",
+        "lastPhrases": [
+          "Sentinel-North-17"
+        ]
+      },
+      {
+        "command": "cmd:read header description",
+        "voiceOverCursor": "420 单元格",
+        "lastPhrases": [
+          "Q1 Group, Units"
+        ]
+      },
+      {
+        "command": "right",
+        "voiceOverCursor": "98000 单元格",
+        "lastPhrases": [
+          "Q1 Group, Revenue 98000"
+        ]
+      }
+    ],
+    "win_edge_nvda_multilevel_baseline_misattribution": [
+      {
+        "command": "1 NVDA+tab",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "PDF Document",
+            "document",
+            "focused",
+            "read only",
+            {
+              "language": "zh_CN"
+            },
+            "￼￼￼"
+          ]
+        ]
+      },
+      {
+        "command": "2 control+home",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "PDF 栏",
+            "tool bar",
+            "button",
+            "collapsed",
+            "目录"
+          ]
+        ]
+      },
+      {
+        "command": "3 NVDA+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "button",
+            "collapsed",
+            "目录"
+          ]
+        ]
+      },
+      {
+        "command": "4 t",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "第 1 页",
+            "landmark",
+            "table",
+            "with 3 rows and 3 columns",
+            "row 1",
+            "column 1",
+            "Region"
+          ]
+        ]
+      },
+      {
+        "command": "5 control+alt+downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "row 2",
+            "Units"
+          ]
+        ]
+      },
+      {
+        "command": "6 control+alt+downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "row 3",
+            "Sentinel-North-17"
+          ]
+        ]
+      },
+      {
+        "command": "7 control+alt+rightArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "column 2",
+            "420"
+          ]
+        ]
+      },
+      {
+        "command": "8 NVDA+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "420"
+          ]
+        ]
+      },
+      {
+        "command": "9 control+alt+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "row 2",
+            "Revenue"
+          ]
+        ]
+      },
+      {
+        "command": "10 control+alt+downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "row 3",
+            "420"
+          ]
+        ]
+      },
+      {
+        "command": "11 NVDA+control+alt+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "row 1",
+            "Q 1 Group"
+          ],
+          [
+            {
+              "language": "en_GB"
+            },
+            "row 2",
+            "Revenue"
+          ],
+          [
+            {
+              "language": "en_GB"
+            },
+            "row 3",
+            "420"
+          ]
+        ]
+      },
+      {
+        "command": "12 control+alt+rightArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "column 3",
+            "98000"
+          ]
+        ]
+      },
+      {
+        "command": "13 control+alt+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Edge of table"
+          ],
+          [
+            {
+              "language": "en_GB"
+            },
+            "98000"
+          ]
+        ]
+      },
+      {
+        "command": "14 control+alt+downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Edge of table"
+          ],
+          [
+            {
+              "language": "en_GB"
+            },
+            "98000"
+          ]
+        ]
+      },
+      {
+        "command": "15 NVDA+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "98000"
+          ]
+        ]
+      },
+      {
+        "command": "16 NVDA+control+alt+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "98000"
+          ]
+        ]
+      },
+      {
+        "command": "17 NVDA+control+alt+leftArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "column 1",
+            "Sentinel-North-17"
+          ],
+          [
+            {
+              "language": "en_GB"
+            },
+            "column 2",
+            "420"
+          ],
+          [
+            {
+              "language": "en_GB"
+            },
+            "column 3",
+            "98000"
+          ]
+        ]
+      }
+    ],
+    "win_chrome_nvda_multilevel_baseline_no_table": [
+      {
+        "command": "1 NVDA+tab",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "包含 1 页内容的 PDF 文档",
+            "document",
+            "focused",
+            "read only",
+            {
+              "language": "zh_CN"
+            },
+            "￼"
+          ]
+        ]
+      },
+      {
+        "command": "2 control+home",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "frame",
+            "button",
+            "expanded",
+            "打开 slash 关闭边栏"
+          ]
+        ]
+      },
+      {
+        "command": "3 NVDA+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "button",
+            "expanded",
+            "打开 slash 关闭边栏"
+          ]
+        ]
+      },
+      {
+        "command": "4 t",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "no next table"
+          ]
+        ]
+      },
+      {
+        "command": "5 control+alt+downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Not in a table cell"
+          ]
+        ]
+      },
+      {
+        "command": "6 control+alt+downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Not in a table cell"
+          ]
+        ]
+      },
+      {
+        "command": "7 control+alt+rightArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Not in a table cell"
+          ]
+        ]
+      },
+      {
+        "command": "8 NVDA+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "button",
+            "expanded",
+            "打开 slash 关闭边栏"
+          ]
+        ]
+      },
+      {
+        "command": "9 control+alt+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Not in a table cell"
+          ]
+        ]
+      },
+      {
+        "command": "10 control+alt+downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Not in a table cell"
+          ]
+        ]
+      }
+    ],
+    "win_edge_nvda_multilevel_fixed_pass": [
+      {
+        "gesture": "1 control+home",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "PDF 栏",
+          "tool bar",
+          "button",
+          "not checked",
+          {
+            "language": "zh_CN"
+          },
+          "绘制"
+        ]
+      },
+      {
+        "gesture": "2 t",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "第 1 页",
+          "region",
+          "table",
+          "with 3 rows and 3 columns",
+          "Q 1 Group"
+        ]
+      },
+      {
+        "gesture": "3 control+alt+downArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "row 2",
+          "column 1",
+          "Re"
+        ]
+      },
+      {
+        "gesture": "4 control+alt+downArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "row 3",
+          "Sentinel-North-17"
+        ]
+      },
+      {
+        "gesture": "5 control+alt+rightArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "column 2",
+          "420"
+        ]
+      },
+      {
+        "gesture": "6 NVDA+upArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "420"
+        ]
+      },
+      {
+        "gesture": "7 control+alt+upArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "row 2",
+          "Units"
+        ]
+      },
+      {
+        "gesture": "8 control+alt+downArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "row 3",
+          "420"
+        ]
+      },
+      {
+        "gesture": "9 NVDA+control+alt+upArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "row 2",
+          "Units",
+          "row 3",
+          "420"
+        ]
+      },
+      {
+        "gesture": "10 NVDA+control+alt+leftArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "column 1",
+          "Sentinel-North-17",
+          "column 2",
+          "420",
+          "column 3",
+          "98000"
+        ]
+      },
+      {
+        "gesture": "11 control+alt+rightArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "98000"
+        ]
+      },
+      {
+        "gesture": "12 NVDA+upArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "98000"
+        ]
+      },
+      {
+        "gesture": "13 control+alt+upArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "row 2",
+          "Revenue"
+        ]
+      },
+      {
+        "gesture": "14 control+alt+downArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "row 3",
+          "98000"
+        ]
+      },
+      {
+        "gesture": "15 NVDA+control+alt+upArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "row 2",
+          "Revenue",
+          "row 3",
+          "98000"
+        ]
+      },
+      {
+        "gesture": "16 NVDA+control+alt+leftArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "column 1",
+          "Sentinel-North-17",
+          "column 2",
+          "420",
+          "column 3",
+          "98000"
+        ]
+      }
+    ],
+    "mac_voiceover_bidi_baselines": [
+      {
+        "document": "reading-lines-bidi.pdf",
+        "command": "into item",
+        "voiceOverCursor": "Blue lantern opens.\nSilver river continues.",
+        "lastPhrases": [
+          "向内 文稿 组 Page 1 包含 Blue lantern opens.\nSilver river continues.",
+          "向内 Page 1 包含 Blue lantern opens.\nSilver river continues. 3个项目 Blue lantern opens.\nSilver river continues."
+        ]
+      },
+      {
+        "document": "reading-lines-bidi.pdf",
+        "command": "cmd:read current line",
+        "voiceOverCursor": "Blue lantern opens.\nSilver river continues.",
+        "lastPhrases": [
+          "向内 Page 1 包含 Blue lantern opens.\nSilver river continues. 3个项目 Blue lantern opens.\nSilver river continues.",
+          "Blue lantern opens.\nSilver river continues."
+        ]
+      },
+      {
+        "document": "reading-lines-bidi.pdf",
+        "command": "cmd:read next line",
+        "voiceOverCursor": "Blue lantern opens.\nSilver river continues.",
+        "lastPhrases": [
+          "Blue lantern opens.\nSilver river continues."
+        ]
+      },
+      {
+        "document": "reading-lines-bidi.pdf",
+        "command": "right",
+        "voiceOverCursor": "ש\nל\nו\nם\nוע\nל\nם",
+        "lastPhrases": [
+          "ש\nל\nו\nם\nוע\nל\nם"
+        ]
+      },
+      {
+        "document": "reading-lines-bidi.pdf",
+        "command": "cmd:read current line",
+        "voiceOverCursor": "ש\nל\nו\nם\nוע\nל\nם",
+        "lastPhrases": [
+          "ש\nל\nו\nם\nוע\nל\nם"
+        ]
+      },
+      {
+        "document": "reading-lines-bidi.pdf",
+        "command": "right",
+        "voiceOverCursor": "Final amber code 7319.",
+        "lastPhrases": [
+          "Final amber code 7319."
+        ]
+      },
+      {
+        "document": "reading-lines-bidi.pdf",
+        "command": "cmd:read current line",
+        "voiceOverCursor": "Final amber code 7319.",
+        "lastPhrases": [
+          "Final amber code 7319."
+        ]
+      },
+      {
+        "document": "chromium-lines-bidi-proof.pdf",
+        "command": "into item",
+        "voiceOverCursor": "Blue lantern opens.",
+        "lastPhrases": [
+          "预览 chromium-lines-bidi-proof.pdf – 1页 窗口 Page 1 包含 Blue lantern opens.",
+          "向内 Page 1 包含 Blue lantern opens. 4个项目 Blue lantern opens."
+        ]
+      },
+      {
+        "document": "chromium-lines-bidi-proof.pdf",
+        "command": "right",
+        "voiceOverCursor": "Silver river continues.",
+        "lastPhrases": [
+          "Silver river continues."
+        ]
+      },
+      {
+        "document": "chromium-lines-bidi-proof.pdf",
+        "command": "right",
+        "voiceOverCursor": "שלום עולם",
+        "lastPhrases": [
+          "שלום עולם",
+          "你当前在页面内部的文本元素上。"
+        ]
+      },
+      {
+        "document": "chromium-lines-bidi-proof.pdf",
+        "command": "right",
+        "voiceOverCursor": "Final amber code 7319.",
+        "lastPhrases": [
+          "Final amber code 7319."
+        ]
+      },
+      {
+        "document": "chromium-lines-bidi-proof.pdf",
+        "command": "left",
+        "voiceOverCursor": "שלום עולם",
+        "lastPhrases": [
+          "שלום עולם",
+          "你当前在页面内部的文本元素上。"
+        ]
+      },
+      {
+        "document": "chromium-lines-bidi-proof.pdf",
+        "command": "into item",
+        "voiceOverCursor": "שלום עולם",
+        "lastPhrases": [
+          "向内 文本 שלום עולם"
+        ]
+      },
+      {
+        "document": "chromium-lines-bidi-proof.pdf",
+        "command": "cmd:read current word",
+        "voiceOverCursor": "שלום עולם",
+        "lastPhrases": [
+          "שלום"
+        ]
+      },
+      {
+        "document": "chromium-lines-bidi-proof.pdf",
+        "command": "cmd:read next word",
+        "voiceOverCursor": "שלום עולם",
+        "lastPhrases": [
+          "שלום"
+        ]
+      },
+      {
+        "document": "chromium-lines-bidi-proof.pdf",
+        "command": "cmd:read next word",
+        "voiceOverCursor": "שלום עולם",
+        "lastPhrases": [
+          "עולם"
+        ]
+      }
+    ],
+    "win_edge_nvda_bidi_positioned_baseline": [
+      {
+        "command": "1 NVDA+tab",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "PDF Document",
+            "document",
+            "focused",
+            "read only",
+            {
+              "language": "zh_CN"
+            },
+            "￼￼￼"
+          ]
+        ]
+      },
+      {
+        "command": "2 find-lines",
+        "speechEvents": []
+      },
+      {
+        "command": "3 NVDA+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "第 1 页",
+            "landmark",
+            "Blue lantern opens dot Silver river continues.",
+            "שלום עולם",
+            "Final amber code 7319."
+          ]
+        ]
+      },
+      {
+        "command": "4 NVDA+v",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Use screen layout off"
+          ]
+        ]
+      },
+      {
+        "command": "5 find-lines",
+        "speechEvents": []
+      },
+      {
+        "command": "6 NVDA+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Blue lantern opens dot Silver river continues."
+          ]
+        ]
+      },
+      {
+        "command": "7 downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "שלום עולם"
+          ]
+        ]
+      },
+      {
+        "command": "8 downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Final amber code 7319."
+          ]
+        ]
+      },
+      {
+        "command": "9 downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Final amber code 7319."
+          ]
+        ]
+      },
+      {
+        "command": "10 downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Final amber code 7319."
+          ]
+        ]
+      }
+    ],
+    "win_edge_nvda_bidi_chromium_reversedchars_fail": [
+      {
+        "command": "1 NVDA+tab",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "PDF Document",
+            "document",
+            "focused",
+            "read only",
+            {
+              "language": "zh_CN"
+            },
+            "￼￼￼"
+          ]
+        ]
+      },
+      {
+        "command": "2 find-lines",
+        "speechEvents": []
+      },
+      {
+        "command": "3 NVDA+upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "第 1 页",
+            "landmark",
+            "Blue lantern opens dot Silver river continues.",
+            "םלוע םולש",
+            "Final amber code 7319."
+          ]
+        ]
+      },
+      {
+        "command": "4 downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Blue lantern opens dot Silver river continues.",
+            "םלוע םולש",
+            "Final amber code 7319."
+          ]
+        ]
+      },
+      {
+        "command": "5 downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Blue lantern opens dot Silver river continues.",
+            "םלוע םולש",
+            "Final amber code 7319."
+          ]
+        ]
+      },
+      {
+        "command": "6 downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Blue lantern opens dot Silver river continues.",
+            "םלוע םולש",
+            "Final amber code 7319."
+          ]
+        ]
+      },
+      {
+        "command": "7 downArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "Blue lantern opens dot Silver river continues.",
+            "םלוע םולש",
+            "Final amber code 7319."
+          ]
+        ]
+      },
+      {
+        "command": "8 upArrow",
+        "speechEvents": [
+          [
+            {
+              "language": "en_GB"
+            },
+            "提供支持的应用 Adobe Acrobat",
+            "content info landmark"
+          ]
+        ]
+      }
+    ],
+    "win_edge_nvda_bare_url_noannotation_ablation": [
+      {
+        "gesture": "2 NVDA+upArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "out of list",
+          "第 2 页",
+          "landmark",
+          "list",
+          "with 4 items",
+          "December 2015.",
+          "  Led visual and interaction design for",
+          "link",
+          "vote dot gov",
+          "redesign on a tight timeline, a"
+        ]
+      },
+      {
+        "gesture": "5 control+leftArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "link",
+          "vote dot gov",
+          "out of link",
+          "redesign"
+        ]
+      },
+      {
+        "gesture": "9 control+rightArrow",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "link",
+          "vote dot gov",
+          "out of link",
+          "redesign"
+        ]
+      },
+      {
+        "gesture": "16 k",
+        "queuedForSynthesis": [
+          {
+            "language": "en_GB"
+          },
+          "vote dot gov",
+          "link"
+        ]
+      }
+    ],
+    "mac_voiceover_remediation_summary": {
+      "fileHashes": {},
+      "observationCount": 0
+    }
+  }
+}

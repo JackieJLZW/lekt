@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this empirical audit or reuse the open 12-PDF cross-reader corpus, please cite it as below."
+title: "Passing PDF/UA-1 Is Not Enough: An Empirical Cross-Reader Audit of Machine-Valid Tagged PDFs Across macOS Preview + VoiceOver and Windows Edge/Chrome + NVDA (2026)"
+version: "1.0"
+date-released: "2026-12-15"
+license: CC-BY-4.0
+url: "https://lektpdf.com/research/2026-pdf-ua-screen-reader-audit"
+doi: "10.5281/zenodo.25226406"
+authors:
+  - family-names: Ding
+    given-names: Jackie
+    affiliation: "Lekt (Hangzhou Jianlan Zhiwei Technology Co., Ltd.)"

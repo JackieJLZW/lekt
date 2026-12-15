@@ -5,6 +5,7 @@
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20Apple%20Silicon%20%7C%20Windows%20x64-1d4ed8)](https://lektpdf.com/#download)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-v1.9.5%20Live-0078d4)](https://lektpdf.com/download/windows-store)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771827.svg)](https://doi.org/10.5281/zenodo.24771827)
+[![DOI Screen-Reader Study](https://zenodo.org/badge/DOI/10.5281/zenodo.25226406.svg)](https://doi.org/10.5281/zenodo.25226406)
 [![Offline](https://img.shields.io/badge/Processing-100%25%20Offline%20%7C%200%20Telemetry-065f46)](https://lektpdf.com/privacy)
 
 **Lekt** is a native **macOS (Apple Silicon, pure `arm64`)** and **Windows x64** desktop workstation for checking and remediating **ISO 14289-1 (PDF/UA-1)**, **ISO 14289-2 (PDF/UA-2)**, and **WCAG 2.2** PDF accessibility—powered locally by **veraPDF 1.30.4**, **Apache PDFBox 3.0.8**, **BSD-3 PDFium**, **Native Vector Auto-Tagging (0 OCR)**, and native OS offline OCR (**Apple Vision** / **Windows WinRT OCR**).
@@ -95,7 +96,9 @@ d53d317ca7f2cf5029a877d78e1ff0df2f34eec2e69c0d64b80cf62dee92ecde  Lekt_1.9.5_x64
 
 ## Documentation, Research & Guides
 
+- [Passing PDF/UA-1 Is Not Enough: 2026 Cross-Reader Screen-Reader Audit (VoiceOver vs. NVDA · 12-PDF Open Corpus)](https://lektpdf.com/research/2026-pdf-ua-screen-reader-audit) — [Technical Report, Telemetry & 12-PDF Open Corpus](./research/2026-screen-reader-pdf-ua-study/) · [Zenodo DOI `10.5281/zenodo.25226406`](https://doi.org/10.5281/zenodo.25226406)
 - [2026 U.S. Higher-Ed & Government PDF Accessibility Study v2.0 (461 Live PDFs · 48 Jurisdictions · PDF/UA-1, UA-2 & WCAG 2.2)](https://lektpdf.com/research/2026-us-edu-gov-pdf-accessibility-study) — [Open-Source Reproducibility Kit & Datasets](./research/2026-us-edu-gov-pdf-study/) · [Zenodo DOI `10.5281/zenodo.24771827`](https://doi.org/10.5281/zenodo.24771827)
+- [2026 DACH Public PDF Accessibility Study v1.0 (321 Live DE/AT/CH PDFs · 75 Institutions · 27 Regions)](https://lektpdf.com/de/research/2026-dach-pdf-barrierefreiheit-studie) — [Zenodo DOI `10.5281/zenodo.25037478`](https://doi.org/10.5281/zenodo.25037478)
 - [PDF/UA, Matterhorn & WCAG 2.2 Error Code Encyclopedia (Top 25 Clauses)](https://lektpdf.com/errors/)
 - [PDF/UA & ADA Title II Remediation Guides & Tool Comparisons (Word, InDesign, LaTeX, Canva, OCR, Acrobat/CommonLook)](https://lektpdf.com/guides/)
 - [Lekt Deutsch — BFSG, BITV 2.0 & EU EAA Offline PDF/UA-Prüfer (DACH)](https://lektpdf.com/de/)

@@ -2,6 +2,16 @@
 
 All notable releases of **Lekt** (`com.jianlanzhiwei.lekt`) are documented here.
 
+## [1.9.7] — 2026-12-16
+### Hardened (Batch Folder Scanner macOS TCC/Bundle Hygiene & Store Packaging Parity)
+- **Batch Folder Recursive Scanner Hardening:** Skips macOS package bundles (`.photoslibrary`, `.photolibrary`, `.aplibrary`, `.musiclibrary`, `.ituneslibrary`, `.tvlibrary`, `.imovielibrary`, `.fcpbundle`, `.app`, `.framework`, `.bundle`, `.pkg`, `.xcodeproj`, `.pages`, `.numbers`, `.key`, etc.), hidden dot-directories, symlinks, and protected `~/Library` / `/Library` / `/System/Library` directories before calling `read_dir`—eliminating unintended macOS Photo Library TCC permission prompts when scanning broad user directories while preserving normal document folders (such as `~/Documents/Library`) and Windows paths.
+- **Verified Dual-Platform & Sandbox Regression Gates:** Passed `74/74` Maven engine tests, `36/36` + `5/5` Rust tests (including positive/negative TCC & symlink scanner sentinels), full UI/Formula/Real-Chrome E2E suites on macOS and Windows, Mac App Store App Sandbox + WKWebView IPC + 2-session Security-Scoped Bookmark gates, and `--strict-packaged` self-tests on Apple Developer ID notarized macOS DMG and Certum OV signed Windows MSI.
+
+## [1.9.6] — 2026-12-15
+### Added & Improved (100% Offline Formula & Math PDF/UA Remediation, Clickable HTML Audit Links & Proof Attribution)
+- **Offline Formula & Math PDF/UA Remediation:** Added Tier 1 offline LaTeX-to-Presentation MathML `/AF` + natural English/German spoken `/Alt` compiler (verified in macOS Apple Preview as native structured `AXMathEquation` trees at `0` veraPDF PDF/UA-1 errors; Adobe Acrobat/JAWS/NVDA-in-Acrobat read `<Formula /Alt>` while Chromium/Edge's built-in viewer currently falls back to underlying glyphs), Tier 2 drag-box **Tag Formula on Page** directly on the PDF canvas, and TeX/LaTeX math font Unicode repair.
+- **Clickable HTML Compliance Report Links & Proof Sample Attribution:** Exported HTML batch/single compliance audit reports now link directly to `https://lektpdf.com/errors/...` clause troubleshooting guides, and watermarked Proof PDFs include quiet `LEKTPDF.COM` attribution inside ISO 14289 `/Artifact` (verified 100% silent on both macOS Preview + VoiceOver and Windows Edge + NVDA).
+
 ## [1.9.5] — 2026-12-11
 ### Fixed & Improved (Real-Device Dual-Platform Screen-Reader Export Fixes — macOS VoiceOver & Windows Edge + NVDA)
 - **Multi-Level Table Header Compatibility in Default Standard Export:** Real-device testing on Windows Edge + NVDA uncovered multi-level table cells where default Standard export caused NVDA to misattribute leaf column headers (e.g., reading `420` under `Revenue` and failing to resolve the leaf header for `98000`) despite passing `veraPDF` PDF/UA-1 with `0` errors. Standard export now uses a dual-reader-compatible header layout for tables with explicit row, group, and leaf column associations—preserving exact cell values, visible layout (`0px` diff), and explicit bindings across both **macOS Preview + VoiceOver** and **Windows Edge + NVDA**.

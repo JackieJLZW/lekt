@@ -1,9 +1,9 @@
 # Lekt — 100% Offline PDF/UA-1, PDF/UA-2 & WCAG 2.2 Accessibility Checker & Visual Remediator
 
 [![Website](https://img.shields.io/badge/Website-lektpdf.com-059669)](https://lektpdf.com/)
-[![Latest Release](https://img.shields.io/badge/Release-v1.9.5-102a4c)](https://github.com/JackieJLZW/lekt/releases/latest)
+[![Latest Release](https://img.shields.io/badge/Release-v1.9.7-102a4c)](https://github.com/JackieJLZW/lekt/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-macOS%20Apple%20Silicon%20%7C%20Windows%20x64-1d4ed8)](https://lektpdf.com/#download)
-[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-v1.9.5%20Live-0078d4)](https://lektpdf.com/download/windows-store)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-v1.9.6%20Live-0078d4)](https://lektpdf.com/download/windows-store)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771827.svg)](https://doi.org/10.5281/zenodo.24771827)
 [![DOI Screen-Reader Study](https://zenodo.org/badge/DOI/10.5281/zenodo.25226406.svg)](https://doi.org/10.5281/zenodo.25226406)
 [![Offline](https://img.shields.io/badge/Processing-100%25%20Offline%20%7C%200%20Telemetry-065f46)](https://lektpdf.com/privacy)
@@ -21,6 +21,8 @@
 - **Native Vector Auto-Tag (Zero OCR Typos):** Untagged digital Word, PowerPoint, LaTeX, or InDesign PDF? Lekt wraps existing vector glyphs, lists (`<L>`/`<LI>`), headings (`<H1>`–`<H3>`), `<Link>`, and `<Form>` widgets directly in-stream (automatically silencing running headers/footers as `/Artifact`) with zero raster OCR typos and 0px visual diff.
 - **100% Offline & Air-Gapped Safe:** Zero PDF files, extracted text, images, or usage telemetry ever leave your device. Built for **FERPA**, **HIPAA**, **ADA Title II**, **EU EAA**, legal, and municipal workflows.
 - **0px Visual Diff + Damaged XRef Recovery:** Every remediation enforces a 150 DPI 0-pixel visual diff gate, and files with broken Acrobat hybrid XRef tables or trailing bytes after `%%EOF` open cleanly in Parser Recovery Mode for 1-click XRef normalization.
+- **Batch Folder macOS Bundle & TCC Scanner Hardening (`v1.9.7`):** Skips macOS package bundles (`.photoslibrary`, `.musiclibrary`, `.app`, etc.), hidden system folders, symlinks, and `~/Library` before traversing directories—eliminating unintended Photo Library prompts while preserving normal document folders (`74/74` engine tests + `36/36` Rust tests passing).
+- **100% Offline Formula & Math PDF/UA Remediation (`v1.9.6`):** Tier 1 offline LaTeX-to-Presentation MathML `/AF` + natural English/German spoken `/Alt` compiler (verified in macOS Apple Preview as native structured `AXMathEquation` trees at `0` veraPDF PDF/UA-1 errors; Adobe Acrobat/JAWS/NVDA-in-Acrobat read `<Formula /Alt>` while Chromium/Edge's built-in viewer currently falls back to underlying glyphs), Tier 2 drag-box **Tag Formula on Page** directly on the PDF canvas, TeX math font Unicode repair, clickable `https://lektpdf.com/errors/...` links in exported HTML compliance reports, and silent `/Artifact` `LEKTPDF.COM` attribution on watermarked Proof samples.
 - **Real-Device VoiceOver & NVDA Verified Export Fixes (`v1.9.5`):** Verified on real macOS Preview + VoiceOver and Windows Edge + NVDA across 7 PDFs (21 pages, `0` veraPDF PDF/UA-1 errors, `0px` diff)—fixes multi-level table header announcements directly in Standard export for both readers, upgrades Native Vector Auto-Tag for hanging-indent & nested list navigation without breaking on wrapped lines, inserts font-calibrated navigable inter-word spacing without shifting glyph positions, and restores inline `<Link>` annotation attribution inside parent paragraphs (`63/63` engine tests passing).
 - **Exact Duplicate Figure Grouping & Fast Live-Progress Preflight (`v1.9.4`):** Fail-closed cryptographic graphics-state fingerprinting groups repeated slide logos, headers, and vector badges so you set `/Alt` or mark `/Artifact` once per unique visual asset (with per-page overrides), paired with single-load batch PDFium cropping, bounded preflight OCR, live percentage progress, merged inline `<Span>` Screen Reader Preview, uncluttered hover-revealed Zone pills, overflow-safe split panes, and single-flight native OS dialog protection.
 - **Zero-Contradiction Badges & 4,987-PDF Real-World Fuzz Hardening (`v1.9.2`–`v1.9.3`):** Separates red machine-checkable PDF/UA errors from amber human-review advisories across all rails and panels, eliminates false header warnings on single-axis merged tables, and adds deterministic `0px`-diff auto-fixes across 4,987 real-world PDF/UA-1 and PDF/UA-2 files (`/CIDToGIDMap`, `/EmbeddedFiles /Desc`, general `<Annot>` OBJR & `/Contents`, PDF/UA-2 single `<Document>` root, `<Note>`→`<FENote>`, `<H>`→`<H1..H6>`, Optional Content, and Widget Artifact unlinking).
@@ -30,19 +32,19 @@
 
 ---
 
-## Official Downloads (`v1.9.5` — Live on Microsoft Store & Direct)
+## Official Downloads (`v1.9.7` Direct Live · Microsoft Store `v1.9.6` Live / Updating to `v1.9.7`)
 
-> **Recommended Install Channels:** **Windows 10/11 users** should install **`v1.9.5` from the Microsoft Store** ([XP8BTZ1QSKF5HH](https://lektpdf.com/download/windows-store)) by default for **zero SmartScreen warnings** and IT-friendly certified Win32 MSI deployment (Certum OV signed direct `.exe` and `.msi` installers remain available below for air-gapped or non-Store machines). **macOS Apple Silicon users** should download Apple Developer ID Notarized **Direct `v1.9.5`** below (Mac App Store `6839490671`, `v1.7.1`, is still awaiting initial Apple review).
+> **Recommended Install Channels:** **Windows 10/11 users** should install **`v1.9.6` from the Microsoft Store** ([XP8BTZ1QSKF5HH](https://lektpdf.com/download/windows-store)) by default for **zero SmartScreen warnings** and IT-friendly certified Win32 MSI deployment (`v1.9.7` updating via Partner Center certification; Certum OV signed direct `v1.9.7` `.exe` and `.msi` installers remain available below for immediate `v1.9.7` access or air-gapped PCs). **macOS Apple Silicon users** should download Apple Developer ID Notarized **Direct `v1.9.7`** below (Mac App Store `6839490671`, `v1.9.7`, is awaiting initial Apple review).
 
 | Platform | Installer / Channel | Signing & Integrity Verification | Download |
 | --- | --- | --- | --- |
-| **Windows 10/11 (Recommended)** | **Microsoft Store** `XP8BTZ1QSKF5HH` (`v1.9.5` Live) | Official Microsoft Store Certified Win32 MSI · Zero SmartScreen | [Get from Microsoft Store](https://lektpdf.com/download/windows-store) |
-| **macOS 13+ (Apple Silicon M1–M4 · Recommended)** | `Lekt_1.9.5_aarch64.dmg` (81.1 MB) | Pure `arm64` · Apple Developer ID Notarized + Stapled | [Download macOS DMG](https://lektpdf.com/download/macos) |
-| **Windows 10/11 x64 (Direct EXE Backup)** | `Lekt_1.9.5_x64-setup.exe` (56.6 MB) | Certum OV Authenticode + RFC 3161 · For non-Store PCs | [Download Windows EXE](https://lektpdf.com/download/windows) |
-| **Windows 10/11 x64 (Direct Enterprise MSI)** | `Lekt_1.9.5_x64_en-US.msi` (61.5 MB) | Certum OV Authenticode + RFC 3161 · For air-gapped / GPO | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
+| **Windows 10/11 (Recommended)** | **Microsoft Store** `XP8BTZ1QSKF5HH` (`v1.9.6` Live · `v1.9.7` updating) | Official Microsoft Store Certified Win32 MSI · Zero SmartScreen | [Get from Microsoft Store](https://lektpdf.com/download/windows-store) |
+| **macOS 13+ (Apple Silicon M1–M4 · Recommended)** | `Lekt_1.9.7_aarch64.dmg` (81.1 MB) | Pure `arm64` · Apple Developer ID Notarized + Stapled | [Download macOS DMG](https://lektpdf.com/download/macos) |
+| **Windows 10/11 x64 (Direct EXE Backup)** | `Lekt_1.9.7_x64-setup.exe` (56.7 MB) | Certum OV Authenticode + RFC 3161 · For non-Store PCs | [Download Windows EXE](https://lektpdf.com/download/windows) |
+| **Windows 10/11 x64 (Direct Enterprise MSI)** | `Lekt_1.9.7_x64_en-US.msi` (61.6 MB) | Certum OV Authenticode + RFC 3161 · For air-gapped / GPO | [Download Windows MSI](https://lektpdf.com/download/windows-msi) |
 | **Third-Party Proof Pack** | `Lekt_PAC_Acrobat_Verification_Pack.zip` | Real Before/After PDFs verified in PAC 2024, Acrobat & veraPDF | [Download Proof Pack](https://lektpdf.com/proof/Lekt_PAC_Acrobat_Verification_Pack.zip) |
-| **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.9.5 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
-| **Homebrew Cask (macOS)** | `jackiejlzw/lekt/lekt` (`v1.9.5`) | Official tap (`brew install --cask jackiejlzw/lekt/lekt`) | [View Homebrew Tap](https://github.com/JackieJLZW/homebrew-lekt) |
+| **Checksums** | `SHA256SUMS.txt` | Published SHA-256 hashes for all v1.9.7 artifacts | [View SHA256SUMS.txt](https://lektpdf.com/download/SHA256SUMS.txt) |
+| **Homebrew Cask (macOS)** | `jackiejlzw/lekt/lekt` (`v1.9.7`) | Official tap (`brew install --cask jackiejlzw/lekt/lekt`) | [View Homebrew Tap](https://github.com/JackieJLZW/homebrew-lekt) |
 
 <p>
   <a href="https://lektpdf.com/download/windows-store">
@@ -50,20 +52,20 @@
   </a>
 </p>
 
-### Verify Download Checksums (`v1.9.5`)
+### Verify Download Checksums (`v1.9.7`)
 
 ```text
-a6c8dc5c12121fdd9ab2c6aaac214750a71f6b12bd93b3ef4641756da50ebd43  Lekt_1.9.5_aarch64.dmg
-4f535bb19b9cba6cf907090b4d32f76caa18d729fa01c4646beb9e5e60feaf48  Lekt_1.9.5_aarch64.app.tar.gz
-501f277eb66870290fe4046823f5c44f9c2a35bac15d225cdfa9f60b74ecbd04  Lekt_1.9.5_x64-setup.exe
-d53d317ca7f2cf5029a877d78e1ff0df2f34eec2e69c0d64b80cf62dee92ecde  Lekt_1.9.5_x64_en-US.msi
+886aa161c84b6ddce2b1c0e0e82b67ba8c03efe753eb3de1beed7d50a2f029fd  Lekt_1.9.7_aarch64.dmg
+097a8140e205f5d4ffaeeb160eb5e0fa924b755324a5bde2911288fed1bf146f  Lekt_1.9.7_aarch64.app.tar.gz
+6f95c57f7e266bf2fd2d1224437338842c318fa6ddf06b359ef19fb75b5fdbc3  Lekt_1.9.7_x64-setup.exe
+4167be9fe66659a9de3b5231be512bd22cd75bfb72e512318060f2bde6e089c6  Lekt_1.9.7_x64_en-US.msi
 ```
 
 ---
 
 ## Feature & Tool Comparison
 
-| Capability | Lekt v1.9.5 | PAC (2024/2026) | Adobe Acrobat Pro | PDFix Pro | CommonLook PDF |
+| Capability | Lekt v1.9.7 | PAC (2024/2026) | Adobe Acrobat Pro | PDFix Pro | CommonLook PDF |
 | --- | --- | --- | --- | --- | --- |
 | **macOS Apple Silicon Native** | Yes (pure `arm64`) | No (Windows only) | Yes | Yes | No (Windows only) |
 | **Windows x64 Native** | Yes | Yes | Yes | Yes | Yes |

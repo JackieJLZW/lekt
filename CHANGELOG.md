@@ -2,6 +2,34 @@
 
 All notable releases of **Lekt** (`com.jianlanzhiwei.lekt`) are documented here.
 
+## [2.0.0] — 2026-12-23
+### Added & Improved (Major Studio Release — Guided Remediation, Interactive Draw Zones, Table Stitcher, Structure Transplant & Academic MathML 3.0)
+- **Guided 3-Step Remediation Workspace (`GuidedWorkspace`):** Streamlined visual workflow walking practitioners from **1. Auto-Fix** → **2. Review (Tables / Alt-Text / Forms / Contrast / Quirks)** → **3. Export & Prove** while keeping full expert tag-tree & inspector controls one click away.
+- **Interactive Canvas Draw Zones (`CanvasMarqueeOverlay` + `InteractiveZoneBuilder`):** Drag boxes directly on any PDF page to tag a `<Table>`, `<Figure>`, or `<Formula>` zone in-stream at `0px` visual diff.
+- **Before / After Screen-Reader Audition (`BeforeAfterAudition`):** Compare unremediated vs. remediated linear screen-reader speech side by side right inside the desktop studio before exporting.
+- **Multi-Page Table Stitcher with Fail-Closed Distinct-Header Protection (`MultiPageTableStitcher`):** Detects and merges genuine split multi-page tables into one unified semantic `<Table>` while strictly blocking merges when the next-page table opens with a distinct `<TH>` header row (verified against real IRS Form W-9 Pages 4–5 and VPAT ACR Page 4 `Section 508 Provision` vs. Pages 2–3 `Criteria`).
+- **Re-Export Structure Transplant (`StructureTransplanter`):** Carry finished PDF/UA structure, reading order, table headers, and figure alt-text onto a newly re-exported InDesign/Word PDF revision without redoing remediation from scratch.
+- **Academic `.tex` / `.typ` / `.qmd` Source-to-Presentation MathML 3.0 Injector (`AcademicSourceInjector`):** Offline recursive-descent LaTeX-to-Presentation MathML 3.0 compiler generating real structured `<mfrac>`, `<msqrt>`, `<mroot>`, `<msup>`, `<msub>`, `<msubsup>`, `<mi>`, `<mn>`, and `<mo>` `/AF` streams (with Fail-Closed exact-text `<P>` fallback and clean `/ActualText` hygiene—verified on real macOS Apple Preview 11.0 + VoiceOver 10 and Windows Edge 159 + NVDA 2026.3.2).
+- **ISO 32000-1 §9.10.2 Font Health & Unicode Guard (`FontHealthRemediator`):** Eliminates false positives on healthy WinAnsi/MacRoman fonts while catching real ISO 14289-1 `7.21.7` / `7.21.8` / `G2_F01` missing-`ToUnicode` and `.notdef` glyph defects (`11/11` recall across official corpus, `0` false positives on healthy PASS PDFs).
+- **Cross-Reader Quirk Linter (`CrossReaderQuirkLinter` `FM-02`/`FM-05`):** Detects & repairs multi-dict `/A` attribute `/BBox` coordinate out-of-range issues across `<Figure>`, `<Formula>`, `<Form>`, and `<Table>` elements (resolving `MCR`/`OBJR` and ancestor `/Pg` bindings; `13/13` official Acrobat `[-32768..32768]` `/BBox` cases clamped with `0` veraPDF regressions).
+- **Brand-Safe OKLCH Contrast Calibration (`ContrastPaletteAnalyzer`), Editorial Alt-Text CSV Round-Trip (`AltTextRoundtrip`), and Department 5-Bucket Batch Triage:** Preserves brand hue in OKLCH space while hitting WCAG 2.2 AA/AAA contrast ratios, imports/exports editorial alt-text spreadsheets cleanly, and triages multi-hundred-PDF department folders into 5 actionable buckets.
+- **Zero-Op Mutation Invariant (`lib.rs`, `v2_commands.rs`, `App.tsx`):** Running Auto-Fix or v2 remediation tools on an already-clean PDF (`0` changes) never mutates the snapshot, pushes an empty Undo entry, or marks the document `• Unsaved`.
+- **Verified Dual-Platform & Real-Corpus Regression Gates:** Passed `97/97` Maven engine tests, `435/435` official veraPDF corpus PDFs (`297` PDF/UA-1 + `138` PDF/UA-2, `0px` diff, `0` crashes), `550`-PDF stress & mutation non-regression suite (`3,300` bundled trimmed-JRE RPCs, `52/52` real mutations, `0` regressions), real-device dual-OS screen-reader audits (macOS Preview + VoiceOver & Windows 11 Edge + NVDA), and `--strict-packaged` self-tests on Apple Developer ID notarized macOS (`arm64` & `x64`) DMGs and Certum OV signed Windows MSI.
+
+## [1.9.10] — 2026-12-18
+### Added & Improved (Intel Mac `x64` Build & Customizable `QC Review` Client Report Card)
+- **Dedicated Apple Developer ID Notarized Intel Mac (`x64`) Build:** Standalone native `x86_64` macOS 13+ installer (`Lekt_1.9.10_x64.dmg`) with bundled Eclipse Temurin 17 `x64` JRE, `x64` BSD-3 PDFium, and dedicated `darwin-x86_64` in-app auto-updater alongside pure Apple Silicon (`arm64`).
+- **Editable Final Review Card Title & Badge in Branded Client Report Studio:** Agencies can customize the review card wording (e.g., `QC Review`) with full backward compatibility for saved defaults, plus serialized Apple Vision OCR cache protection.
+
+## [1.9.9] — 2026-12-17
+### Added & Improved (Editable Branded Clean Delivery Client Report Studio & 1,000+ Page InDesign Compaction)
+- **Branded Clean Delivery Client Report Studio (Team & Batch):** Upload a custom agency logo with zero-seam `/SMask` blending, edit plain-English delivery copy & brand colors with persistent agency defaults, preview across batch folders, and export accessible 1-page Letter PDF reports passing `0` PDF/UA-1 and `0` WCAG 2.2 errors.
+- **1,000+ Page InDesign Sparse `ParentTree` Compaction:** Eliminated sparse-null memory spikes so 1,000+ page directories validate and auto-fix smoothly on 8–16 GB machines with a live 3-stage progress overlay.
+
+## [1.9.8] — 2026-12-16
+### Added & Improved (Batch ↔ Document Live Sync & Safe Save-and-Next Queue)
+- **Live Batch Queue Sync:** Real-time `FIXED · UNSAVED` / `UNAPPLIED DRAFT` table status overlay, slim non-destructive `Batch Queue` bar with 1-click `Save Output` / `Save & Next →`, export filename deduplication, and centralized unapplied panel-draft guards.
+
 ## [1.9.7] — 2026-12-16
 ### Hardened (Batch Folder Scanner macOS TCC/Bundle Hygiene & Store Packaging Parity)
 - **Batch Folder Recursive Scanner Hardening:** Skips macOS package bundles (`.photoslibrary`, `.photolibrary`, `.aplibrary`, `.musiclibrary`, `.ituneslibrary`, `.tvlibrary`, `.imovielibrary`, `.fcpbundle`, `.app`, `.framework`, `.bundle`, `.pkg`, `.xcodeproj`, `.pages`, `.numbers`, `.key`, etc.), hidden dot-directories, symlinks, and protected `~/Library` / `/Library` / `/System/Library` directories before calling `read_dir`—eliminating unintended macOS Photo Library TCC permission prompts when scanning broad user directories while preserving normal document folders (such as `~/Documents/Library`) and Windows paths.
